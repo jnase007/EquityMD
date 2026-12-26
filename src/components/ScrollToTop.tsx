@@ -13,6 +13,7 @@ export function ScrollToTop({
   position = 'right' 
 }: ScrollToTopProps) {
   const [isVisible, setIsVisible] = useState(false);
+  const [cookieBannerVisible, setCookieBannerVisible] = useState(false);
 
   useEffect(() => {
     const toggleVisibility = () => {
@@ -20,7 +21,14 @@ export function ScrollToTop({
     };
 
     window.addEventListener('scroll', toggleVisibility, { passive: true });
-    return () => window.removeEventListener('scroll', toggleVisibility);
+    const syncCookie = () => setCookieBannerVisible(document.body.classList.contains('cookie-banner-visible'));
+    syncCookie();
+    const observer = new MutationObserver(syncCookie);
+    observer.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    return () => {
+      window.removeEventListener('scroll', toggleVisibility);
+      observer.disconnect();
+    };
   }, [threshold]);
 
   const scrollToTop = () => {
@@ -34,7 +42,8 @@ export function ScrollToTop({
     <button
       onClick={scrollToTop}
       className={`
-        fixed bottom-20 z-40 p-3 
+        fixed z-40 p-3 
+        ${cookieBannerVisible ? 'bottom-36' : 'bottom-20'}
         bg-gray-800 text-white rounded-full shadow-lg
         hover:bg-gray-700 hover:scale-110
         transition-all duration-300 ease-out

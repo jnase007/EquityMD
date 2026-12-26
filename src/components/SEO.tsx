@@ -404,8 +404,8 @@ export function SyndicatorSchema({
   yearsInBusiness,
   totalDeals,
   aum,
-  rating = 4.5,
-  reviewCount = 10,
+  rating,
+  reviewCount,
   bbbRating,
   bbbAccredited,
   trustpilotRating,
@@ -420,7 +420,7 @@ export function SyndicatorSchema({
   const additionalProps: Record<string, unknown>[] = [
     yearsInBusiness != null && { "@type": "PropertyValue", name: "Years in Business", value: yearsInBusiness },
     totalDeals != null && { "@type": "PropertyValue", name: "Total Deals", value: totalDeals },
-    aum != null && { "@type": "PropertyValue", name: "Assets Under Management", value: `$${(aum / 1000000).toFixed(0)}M` },
+    aum != null && aum > 0 && { "@type": "PropertyValue", name: "Assets Under Management", value: aum >= 1_000_000_000 ? `$${(aum / 1_000_000_000).toFixed(aum >= 10_000_000_000 ? 0 : 1).replace(/\.0$/, '')}B` : `$${(aum / 1_000_000).toFixed(0)}M` },
     bbbRating && { "@type": "PropertyValue", name: "BBB Rating", value: bbbRating },
     trustpilotRating != null && { "@type": "PropertyValue", name: "Trustpilot Rating", value: trustpilotRating.toString() },
     googleRating != null && { "@type": "PropertyValue", name: "Google Rating", value: googleRating.toString() },
@@ -440,13 +440,17 @@ export function SyndicatorSchema({
       ...(state && { addressRegion: state }),
       ...(location && !city && !state && { addressLocality: location }),
     } : undefined,
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": rating.toString(),
-      "reviewCount": reviewCount.toString(),
-      "bestRating": "5",
-      "worstRating": "1"
-    },
+    ...(rating != null && reviewCount != null && rating > 0 && reviewCount > 0
+      ? {
+          aggregateRating: {
+            "@type": "AggregateRating",
+            ratingValue: rating.toString(),
+            reviewCount: reviewCount.toString(),
+            bestRating: "5",
+            worstRating: "1",
+          },
+        }
+      : {}),
     "priceRange": "$$$",
     "additionalProperty": additionalProps,
     ...(website && { sameAs: [website] }),

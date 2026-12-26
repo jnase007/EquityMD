@@ -65,10 +65,11 @@ export function getSyndicatorLocation(companyName: string, currentCity?: string,
     return override;
   }
 
-  // Return current location or defaults
+  // Return stored location values only. Callers should hide empty fields
+  // instead of showing placeholder city/state text.
   return {
-    city: currentCity || 'Unknown',
-    state: currentState || 'Unknown'
+    city: currentCity || '',
+    state: currentState || ''
   };
 }
 

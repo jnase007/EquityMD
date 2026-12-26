@@ -109,6 +109,11 @@ export function CookieConsent() {
     }
   };
 
+  useEffect(() => {
+    document.body.classList.toggle('cookie-banner-visible', isVisible && !(modalOpen && !showSettings));
+    return () => document.body.classList.remove('cookie-banner-visible');
+  }, [isVisible, modalOpen, showSettings]);
+
   if (!isVisible) return null;
   // Hide while a modal is open (but keep showing if the user is mid-settings).
   if (modalOpen && !showSettings) return null;
@@ -127,7 +132,7 @@ export function CookieConsent() {
         className={`fixed z-[70] animate-slide-up ${
           showSettings
             ? 'inset-x-4 bottom-4 sm:inset-x-auto sm:bottom-5 sm:right-5 sm:max-w-sm'
-            : 'inset-x-4 bottom-4 sm:inset-x-auto sm:bottom-5 sm:right-5 sm:max-w-[300px]'
+            : 'inset-x-3 bottom-3 sm:inset-x-auto sm:bottom-5 sm:right-5 sm:max-w-[300px]'
         }`}
       >
         <div className="relative overflow-hidden rounded-2xl bg-white/80 backdrop-blur-xl shadow-2xl ring-1 ring-gray-900/5 transition hover:bg-white/95">
@@ -231,7 +236,7 @@ export function CookieConsent() {
             </div>
           ) : (
             /* ============ MAIN BANNER ============ */
-            <div className="p-3.5">
+            <div className="p-3">
               <div className="mb-2.5 flex items-start gap-2.5">
                 <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-blue-600 to-indigo-600 shadow-md shadow-blue-600/20">
                   <Cookie className="h-4 w-4 text-white" />

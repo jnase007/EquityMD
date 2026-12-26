@@ -42,9 +42,14 @@ import { Footer } from "../components/Footer";
 import { RelatedLinks } from "../components/RelatedLinks";
 import {
   getSyndicatorLogo,
-  getSyndicatorLocation,
   getSyndicatorDescription,
 } from "../lib/syndicator-logos";
+import {
+  formatDealVolume,
+  formatLocation,
+  formatMinInvestment,
+  uniqueLabels,
+} from "../lib/directory-format";
 
 interface Review {
   id: string;
@@ -150,9 +155,19 @@ export function SyndicatorProfile() {
         console.error("Error fetching syndicator by slug:", slugError);
         return;
       }
-      // Prefer the claimed (owner-backed) row; otherwise the first match.
-      const syndicatorData =
-        (matches || []).find((s: any) => s.claimed_by) || (matches || [])[0] || null;
+      // Prefer the claimed row, then the more complete duplicate, so a blank
+      // copy of the same firm does not hide stored location or description.
+      const rankedMatches = [...(matches || [])].sort((a: any, b: any) => {
+        const score = (row: any) =>
+          (row.claimed_by ? 8 : 0) +
+          (row.city ? 4 : 0) +
+          (row.state ? 4 : 0) +
+          (row.company_description ? 3 : 0) +
+          (row.website_url ? 2 : 0) +
+          (row.verification_status === "verified" || row.verification_status === "premier" ? 2 : 0);
+        return score(b) - score(a);
+      });
+      const syndicatorData = rankedMatches[0] || null;
       if (!syndicatorData) {
         return;
       }
@@ -300,7 +315,7 @@ export function SyndicatorProfile() {
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50 overflow-x-hidden">
       <SEO
         title={`${syndicator.company_name} Reviews & Ratings 2026 | EquityMD`}
-        description={`Read investor reviews of ${syndicator.company_name}. ${syndicator.years_in_business || 'Several'} years in business, $${(syndicator.total_deal_volume || 0) >= 1e6 ? `${((syndicator.total_deal_volume || 0) / 1e6).toFixed(0)}M` : (syndicator.total_deal_volume || 0).toLocaleString()} in deals. Compare ratings, track record, and minimum investment on EquityMD.`}
+        description={`Review ${syndicator.company_name} on EquityMD.${syndicator.years_in_business ? ` ${syndicator.years_in_business} years in business.` : ''}${formatDealVolume(syndicator.total_deal_volume) ? ` ${formatDealVolume(syndicator.total_deal_volume)} listed deal volume.` : ''} Compare stored track record, markets, and minimum investment.`}
         canonical={`https://equitymd.com/syndicators/${slug}`}
         image={syndicator.company_logo_url || undefined}
         breadcrumbs={[
@@ -311,7 +326,7 @@ export function SyndicatorProfile() {
       />
       <SyndicatorSchema
         name={syndicator.company_name}
-        description={syndicator.bio || `${syndicator.company_name} is a verified real estate syndicator specializing in commercial real estate investments.`}
+        description={syndicator.company_description || syndicator.bio || `${syndicator.company_name} syndicator profile on EquityMD.`}
         image={syndicator.company_logo_url || 'https://equitymd.com/og-image.png'}
         url={`https://equitymd.com/syndicators/${slug}`}
         location={syndicator.location}
@@ -320,8 +335,8 @@ export function SyndicatorProfile() {
         yearsInBusiness={syndicator.years_in_business}
         totalDeals={syndicator.total_deals}
         aum={syndicator.total_deal_volume}
-        rating={averageRating || 4.7}
-        reviewCount={reviews.length || syndicator.total_reviews || 15}
+        rating={reviews.length > 0 ? averageRating : undefined}
+        reviewCount={reviews.length > 0 ? reviews.length : undefined}
         bbbRating={syndicator.bbb_rating}
         bbbAccredited={syndicator.bbb_accredited}
         trustpilotRating={syndicator.trustpilot_rating}
@@ -371,21 +386,7 @@ export function SyndicatorProfile() {
                 <div className="flex items-center">
                   <MapPin className="h-5 w-5 mr-1" />
                   <span>
-                    {
-                      getSyndicatorLocation(
-                        syndicator.company_name,
-                        syndicator.city,
-                        syndicator.state
-                      ).city
-                    }
-                    ,{" "}
-                    {
-                      getSyndicatorLocation(
-                        syndicator.company_name,
-                        syndicator.city,
-                        syndicator.state
-                      ).state
-                    }
+                    {formatLocation(syndicator.city, syndicator.state) || "Location not listed"}
                   </span>
                 </div>
                 <div className="flex items-center">
@@ -394,17 +395,23 @@ export function SyndicatorProfile() {
                     fill="currentColor"
                   />
                   <span className="text-white">
-                    {averageRating} ({reviews.length} reviews)
+                    {reviews.length > 0
+                      ? `${averageRating} EquityMD rating from ${reviews.length} review${reviews.length === 1 ? "" : "s"}`
+                      : "No investor reviews yet"}
                   </span>
                 </div>
-                <div className="flex items-center">
-                  <Briefcase className="h-5 w-5 mr-1" />
-                  <span>{syndicator.years_in_business} years in business</span>
-                </div>
-                <div className="flex items-center bg-white/20 px-3 py-1 rounded-full">
-                  <Shield className="h-4 w-4 mr-1" />
-                  <span className="text-sm font-medium">Verified</span>
-                </div>
+                {syndicator.years_in_business ? (
+                  <div className="flex items-center">
+                    <Briefcase className="h-5 w-5 mr-1" />
+                    <span>{syndicator.years_in_business} years in business</span>
+                  </div>
+                ) : null}
+                {(syndicator.verification_status === "verified" || syndicator.verification_status === "premier") && (
+                  <div className="flex items-center bg-white/20 px-3 py-1 rounded-full">
+                    <Shield className="h-4 w-4 mr-1" />
+                    <span className="text-sm font-medium">Verified</span>
+                  </div>
+                )}
               </div>
 
               <div className="flex flex-wrap gap-3">
@@ -493,11 +500,63 @@ export function SyndicatorProfile() {
                 About {syndicator.company_name}
               </h2>
               <p className="text-gray-600 whitespace-pre-line mb-6">
-                {getSyndicatorDescription(
-                  syndicator.company_name,
-                  syndicator.company_description
-                )}
+                {syndicator.company_description
+                  ? getSyndicatorDescription(
+                      syndicator.company_name,
+                      syndicator.company_description
+                    )
+                  : "Description not listed"}
               </p>
+              {(uniqueLabels(syndicator.specialties, 8).length > 0 ||
+                uniqueLabels(syndicator.investment_focus, 8).length > 0 ||
+                uniqueLabels(syndicator.target_markets, 8).length > 0 ||
+                formatMinInvestment(syndicator.min_investment) ||
+                syndicator.team_size > 0) && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-2">
+                  {uniqueLabels(syndicator.investment_focus, 8).length > 0 && (
+                    <div>
+                      <div className="text-sm text-gray-500 mb-1">Investment focus</div>
+                      <div className="flex flex-wrap gap-2">
+                        {uniqueLabels(syndicator.investment_focus, 8).map((item) => (
+                          <span key={item} className="text-xs bg-emerald-50 text-emerald-700 px-2 py-1 rounded-full">
+                            {item}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  {uniqueLabels(syndicator.specialties, 8).length > 0 && (
+                    <div>
+                      <div className="text-sm text-gray-500 mb-1">Specialties</div>
+                      <div className="flex flex-wrap gap-2">
+                        {uniqueLabels(syndicator.specialties, 8).map((item) => (
+                          <span key={item} className="text-xs bg-emerald-50 text-emerald-700 px-2 py-1 rounded-full">
+                            {item}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  {uniqueLabels(syndicator.target_markets, 8).length > 0 && (
+                    <div>
+                      <div className="text-sm text-gray-500 mb-1">Target markets</div>
+                      <p className="text-gray-700">{uniqueLabels(syndicator.target_markets, 8).join(", ")}</p>
+                    </div>
+                  )}
+                  {formatMinInvestment(syndicator.min_investment) && (
+                    <div>
+                      <div className="text-sm text-gray-500 mb-1">Minimum investment</div>
+                      <p className="font-semibold text-gray-900">{formatMinInvestment(syndicator.min_investment)}</p>
+                    </div>
+                  )}
+                  {syndicator.team_size > 0 && (
+                    <div>
+                      <div className="text-sm text-gray-500 mb-1">Team size</div>
+                      <p className="font-semibold text-gray-900">{syndicator.team_size}</p>
+                    </div>
+                  )}
+                </div>
+              )}
 
               {syndicator.company_name === "Sutera Properties" && (
                 <div className="mt-8">
@@ -639,11 +698,13 @@ export function SyndicatorProfile() {
                       fill="currentColor"
                     />
                     <span className="ml-2 font-medium">
-                      {averageRating.toFixed(1)}
+                      {reviews.length > 0 ? averageRating.toFixed(1) : "No reviews yet"}
                     </span>
-                    <span className="ml-1 text-gray-500">
-                      ({reviews.length} reviews)
-                    </span>
+                    {reviews.length > 0 && (
+                      <span className="ml-1 text-gray-500">
+                        ({reviews.length} EquityMD review{reviews.length === 1 ? "" : "s"})
+                      </span>
+                    )}
                   </div>
                 </div>
                 <button
@@ -924,7 +985,7 @@ export function SyndicatorProfile() {
                 <div>
                   <div className="text-sm text-gray-500">Total Deal Volume</div>
                   <div className="text-2xl font-bold">
-                    ${syndicator.total_deal_volume?.toLocaleString()}
+                    {formatDealVolume(syndicator.total_deal_volume) || "Not listed"}
                   </div>
                 </div>
                 <div>
@@ -933,21 +994,26 @@ export function SyndicatorProfile() {
                     {projectStats.activeDeals}
                   </div>
                 </div>
-                <div>
-                  <div className="text-sm text-gray-500">Average Return</div>
-                  <div className="text-2xl font-bold text-green-600">
-                    {projectStats.averageReturn}%
+                {projectStats.averageReturn ? (
+                  <div>
+                    <div className="text-sm text-gray-500">Average Return</div>
+                    <div className="text-2xl font-bold text-green-600">
+                      {projectStats.averageReturn}%
+                    </div>
                   </div>
-                </div>
-                <div>
-                  <div className="text-sm text-gray-500">Total Investors</div>
-                  <div className="text-2xl font-bold">
-                    {projectStats.totalInvestors}
+                ) : null}
+                {projectStats.totalInvestors ? (
+                  <div>
+                    <div className="text-sm text-gray-500">Total Investors</div>
+                    <div className="text-2xl font-bold">
+                      {projectStats.totalInvestors}
+                    </div>
                   </div>
-                </div>
+                ) : null}
               </div>
             </div>
 
+            {syndicator.profile?.full_name && (
             <div className="bg-white rounded-lg shadow-sm p-6">
               <h2 className="text-xl font-bold mb-6">Leadership</h2>
               <div className="space-y-4">
@@ -967,15 +1033,16 @@ export function SyndicatorProfile() {
                     <div className="font-medium">
                       {syndicator.profile?.full_name}
                     </div>
-                    <div className="text-sm text-gray-500">
-                      {syndicator.company_name === "Sutera Properties"
-                        ? "Owner + Founder"
-                        : "Managing Partner"}
-                    </div>
+                    {syndicator.company_name === "Sutera Properties" && (
+                      <div className="text-sm text-gray-500">
+                        Owner + Founder
+                      </div>
+                    )}
                   </div>
                 </div>
               </div>
             </div>
+            )}
           </div>
         </div>
       </div>
