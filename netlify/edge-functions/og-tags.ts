@@ -1,5 +1,5 @@
 import type { Context } from "https://edge.netlify.com";
-import { blogCanonicalUrl } from "./blog-canonicals.ts";
+import { blogCanonicalUrl } from "../../src/lib/blog-canonicals.ts";
 
 const SUPABASE_URL = Deno.env.get("VITE_SUPABASE_URL") || "https://fzacguhxadpvjrmycwes.supabase.co";
 const SUPABASE_ANON_KEY = Deno.env.get("VITE_SUPABASE_ANON_KEY") || Deno.env.get("SUPABASE_ANON_KEY") || "";
