@@ -225,9 +225,9 @@ export function Blog() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50/30 to-slate-50">
       <SEO
-        title="Real Estate Syndication Blog | Investing Guides & Market Analysis | EquityMD"
-        description="Expert articles on real estate syndication, passive income strategies, deal analysis, and market trends for accredited investors. Updated weekly."
-        keywords="real estate syndication blog, passive income investing guide, commercial real estate analysis, syndication strategies, accredited investor education"
+        title="Apartment and Multifamily Syndication Guides | EquityMD"
+        description="Apartment syndication and multifamily syndication guides covering returns, minimum investment, risks, and exit strategies for accredited investors."
+        keywords="apartment syndication, multifamily syndication, multifamily syndication returns, multifamily syndication minimum investment, multifamily syndication risks, multifamily exit strategies"
         canonical="https://equitymd.com/blog"
         breadcrumbs={[
           { name: 'Home', url: 'https://equitymd.com' },
@@ -253,13 +253,12 @@ export function Blog() {
             </div>
             
             <h1 className="text-4xl lg:text-5xl font-bold mb-6 leading-tight">
-              CRE Syndication
-              <span className="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent"> Insights</span>
+              Apartment and Multifamily
+              <span className="bg-gradient-to-r from-blue-400 to-indigo-400 bg-clip-text text-transparent"> Syndication Guides</span>
             </h1>
             
             <p className="text-xl text-blue-100 mb-10 leading-relaxed">
-              Expert tips, market analysis, and strategies to succeed in commercial real estate syndication. 
-              Learn from industry professionals and build your wealth.
+              Apartment syndication, also called multifamily syndication, is a deal where a sponsor raises capital from passive investors to buy and operate an apartment community.
             </p>
 
             {/* Search Bar */}
@@ -287,6 +286,24 @@ export function Blog() {
       </div>
 
       <div className="max-w-6xl mx-auto px-4 py-12 lg:py-16">
+        <section className="mb-12 grid gap-4 md:grid-cols-2">
+          <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 className="text-lg font-semibold text-slate-900">What is apartment syndication?</h2>
+            <p className="mt-2 text-slate-600">A sponsor finds, finances, and manages the property. Passive investors contribute capital and receive distributions without day-to-day management. Read the <Link className="text-blue-700 underline" to="/resources/education/apartment-syndication-guide">apartment syndication guide</Link> or the <Link className="text-blue-700 underline" to="/blog/how-apartment-syndication-works-a-step-by-step-guide-ms9y">step-by-step apartment syndication guide</Link>.</p>
+          </article>
+          <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 className="text-lg font-semibold text-slate-900">What returns do syndications target?</h2>
+            <p className="mt-2 text-slate-600">EquityMD’s How It Works page says typical syndications target 6-10% annual cash-on-cash returns and 15-20% IRR over a 3-7 year hold. Those are targets, not guarantees. See <Link className="text-blue-700 underline" to="/blog/understanding-irr-in-real-estate-syndications-a-guide-bnrj">how syndication returns are measured</Link>.</p>
+          </article>
+          <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 className="text-lg font-semibold text-slate-900">What is the minimum investment?</h2>
+            <p className="mt-2 text-slate-600">How It Works says minimums typically range from $25,000 to $100,000, and some deals are lower or higher. Among syndicators on EquityMD that list a minimum, the most common stored amount is $50,000. See the <Link className="text-blue-700 underline" to="/blog/how-much-is-the-syndication-minimum-investment-for-beginners">minimum investment guide</Link>.</p>
+          </article>
+          <article className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+            <h2 className="text-lg font-semibold text-slate-900">What are the risks and exit strategies?</h2>
+            <p className="mt-2 text-slate-600">Risks include sponsor execution, leverage, vacancy, interest rates, illiquidity, capital calls, and loss of principal. Common exits are a sale or a refinance. Read <Link className="text-blue-700 underline" to="/blog/top-syndication-red-flags-to-avoid-in-real-estate-deals-dfnh">syndication risks and red flags</Link> and <Link className="text-blue-700 underline" to="/blog/common-exit-strategies-in-apartment-syndications-explained-bot4">multifamily exit strategies</Link>.</p>
+          </article>
+        </section>
         {/* Category Filter */}
         <div className="mb-12">
           <div className="flex flex-wrap gap-2 justify-center">

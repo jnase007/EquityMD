@@ -6,6 +6,7 @@ import { RelatedLinks } from '../components/RelatedLinks';
 import { SEO } from '../components/SEO';
 import { Calendar, User, ArrowLeft, Tag, Loader2, Clock, ExternalLink, BookOpen, CheckCircle2, Quote, TrendingUp, Shield, DollarSign, Share2, Twitter, Linkedin, Copy, Check } from 'lucide-react';
 import { supabase } from '../lib/supabase';
+import { blogCanonicalUrl } from '../lib/blog-canonicals';
 import { useTheme } from '../contexts/ThemeContext';
 
 interface FAQItem {
@@ -589,7 +590,7 @@ Real estate syndication is a proven path to financial freedom. With patience and
 
 
 // Generate JSON-LD Schema for Article
-function generateArticleSchema(post: BlogPostData, slug: string) {
+function generateArticleSchema(post: BlogPostData, slug: string, canonicalUrl = `https://equitymd.com/blog/${slug}`) {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -613,7 +614,7 @@ function generateArticleSchema(post: BlogPostData, slug: string) {
     "dateModified": post.published_at,
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://equitymd.com/blog/${slug}`
+      "@id": canonicalUrl
     },
     "keywords": post.meta_keywords?.join(', ') || ''
   };
@@ -915,7 +916,7 @@ export function BlogPost() {
   };
 
   // Schema markup
-  const articleSchema = generateArticleSchema(post, slug || '');
+  const articleSchema = generateArticleSchema(post, slug || '', blogCanonicalUrl(slug || ''));
   const faqSchema = post.faq_schema ? generateFAQSchema(post.faq_schema) : null;
   const breadcrumbSchema = generateBreadcrumbSchema(post, slug || '');
 
@@ -925,7 +926,7 @@ export function BlogPost() {
         title={`${post.title} | EquityMD Blog`}
         description={post.meta_description || post.excerpt}
         keywords={post.meta_keywords?.join(', ') || 'multifamily investing, real estate syndication'}
-        canonical={`https://equitymd.com/blog/${slug}`}
+        canonical={blogCanonicalUrl(slug || '')}
         type="article"
         articlePublishedTime={post.published_at}
         articleModifiedTime={post.updated_at || post.published_at}
