@@ -236,8 +236,8 @@ export function CookieConsent() {
             </div>
           ) : (
             /* ============ MAIN BANNER ============ */
-            <div className="p-3">
-              <div className="mb-2.5 flex items-start gap-2.5">
+            <div className="p-2.5 sm:p-3">
+              <div className="mb-2 flex items-start gap-2.5">
                 <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-blue-600 to-indigo-600 shadow-md shadow-blue-600/20">
                   <Cookie className="h-4 w-4 text-white" />
                 </div>

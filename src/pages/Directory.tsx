@@ -6,7 +6,7 @@ import { Footer } from '../components/Footer';
 import { SEO, ItemListSchema } from '../components/SEO';
 import { FAQSection } from '../components/FAQSection';
 import { AuthModal } from '../components/AuthModal';
-import { getSyndicatorLogo } from '../lib/syndicator-logos';
+import { getSyndicatorLogo, getSyndicatorLocation } from '../lib/syndicator-logos';
 import { LoadingSkeleton } from '../components/LoadingSkeleton';
 import { supabase } from '../lib/supabase';
 import { useAuthStore } from '../lib/store';
@@ -143,8 +143,13 @@ function collapseDuplicates(records: Syndicator[]): Syndicator[] {
   return Array.from(bestByKey.values());
 }
 
+function resolvedLocation(syndicator: Syndicator) {
+  const location = getSyndicatorLocation(syndicator.company_name, syndicator.city || '', syndicator.state || '');
+  return formatLocation(location.city, location.state);
+}
+
 function LocationLine({ syndicator, compact = false }: { syndicator: Syndicator; compact?: boolean }) {
-  const location = formatLocation(syndicator.city, syndicator.state);
+  const location = resolvedLocation(syndicator);
   return (
     <div className={`flex items-center text-gray-500 ${compact ? 'text-sm' : 'text-sm'}`}>
       <MapPin className={`${compact ? 'w-3 h-3' : 'w-4 h-4'} mr-1 flex-shrink-0`} />
@@ -167,9 +172,14 @@ function RatingLine({ syndicator }: { syndicator: Syndicator }) {
   }
   if (syndicator.google_rating && syndicator.google_rating > 0) {
     return (
-      <div className="text-sm text-gray-600">
-        Google rating {Number(syndicator.google_rating).toFixed(1)}
-        {syndicator.google_review_count ? ` (${syndicator.google_review_count.toLocaleString()} reviews)` : ''}
+      <div className="flex items-center gap-1 text-sm text-gray-700">
+        <Star className="w-4 h-4 text-amber-400" fill="currentColor" />
+        <span className="font-medium">Google rating {Number(syndicator.google_rating).toFixed(1)}</span>
+        {syndicator.google_review_count ? (
+          <span className="text-gray-500">from {syndicator.google_review_count.toLocaleString()} Google reviews</span>
+        ) : (
+          <span className="text-gray-500">Google review count not listed</span>
+        )}
       </div>
     );
   }
@@ -177,7 +187,7 @@ function RatingLine({ syndicator }: { syndicator: Syndicator }) {
     return (
       <div className="text-sm text-gray-600">
         Trustpilot rating {Number(syndicator.trustpilot_rating).toFixed(1)}
-        {syndicator.trustpilot_review_count ? ` (${syndicator.trustpilot_review_count.toLocaleString()} reviews)` : ''}
+        {syndicator.trustpilot_review_count ? ` from ${syndicator.trustpilot_review_count.toLocaleString()} Trustpilot reviews` : ' · Trustpilot review count not listed'}
       </div>
     );
   }
@@ -317,6 +327,7 @@ export function Directory() {
       const searchFields = [
         syndicator.company_name,
         syndicator.company_description,
+        resolvedLocation(syndicator),
         syndicator.city,
         syndicator.state,
         ...(syndicator.specialties || []),
@@ -325,7 +336,7 @@ export function Directory() {
       ].map(field => field?.toLowerCase() || '');
 
       const matchesSearch = searchTerm === '' || searchFields.some(field => field.includes(searchTerm.toLowerCase()));
-      const matchesState = !selectedState || statesMatch(syndicator.state, selectedState);
+      const matchesState = !selectedState || statesMatch(getSyndicatorLocation(syndicator.company_name, syndicator.city || '', syndicator.state || '').state, selectedState);
       const matchesSpecialty = !selectedSpecialty || [...(syndicator.specialties || []), ...(syndicator.investment_focus || [])]
         .some((value) => value?.trim().toLowerCase() === selectedSpecialty.toLowerCase());
       const years = syndicator.years_in_business;
@@ -439,11 +450,11 @@ export function Directory() {
             </div>
             <div>
               <h1 className="text-2xl lg:text-3xl font-bold text-white">Syndicator Directory</h1>
-              <p className="text-white/80 text-sm">Compare real estate investment firms using the details each profile has listed</p>
+              <p className="text-white/80 text-sm hidden sm:block">Compare real estate investment firms using the details each profile has listed</p>
             </div>
           </div>
 
-          <div className="flex flex-wrap gap-3 mt-4 mb-5">
+          <div className="flex flex-wrap gap-3 mt-3 mb-3 sm:mt-4 sm:mb-5">
             <div className="bg-white/20 backdrop-blur rounded-xl px-4 py-2">
               <span className="text-white/70 text-sm">Listed syndicators</span>
               <p className="text-white font-bold text-xl">{syndicators.length}</p>
@@ -497,7 +508,7 @@ export function Directory() {
                     className="group relative"
                   >
                     <div className="absolute -inset-1 bg-gradient-to-r from-amber-400 to-orange-400 rounded-2xl opacity-20 group-hover:opacity-30 transition blur"></div>
-                    <div className="relative bg-white rounded-2xl shadow-lg p-6 border border-amber-100 hover:shadow-2xl group-hover:-translate-y-1 transition-all duration-300">
+                    <div className="relative bg-white rounded-2xl shadow-lg p-4 sm:p-6 border border-amber-100 hover:shadow-2xl group-hover:-translate-y-1 transition-all duration-300">
                       <div className="mb-3 flex justify-end">
                         <div className="bg-gradient-to-r from-amber-400 to-orange-400 text-white px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1">
                           <Star className="h-3 w-3" fill="currentColor" />
@@ -534,7 +545,7 @@ export function Directory() {
                         </div>
                       </div>
 
-                      <p className="text-sm text-gray-600 mb-4 line-clamp-3">
+                      <p className="text-sm text-gray-600 mb-3 sm:mb-4 line-clamp-2 sm:line-clamp-3">
                         {description || 'Description not listed'}
                       </p>
 

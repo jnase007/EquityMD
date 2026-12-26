@@ -43,6 +43,7 @@ import { RelatedLinks } from "../components/RelatedLinks";
 import {
   getSyndicatorLogo,
   getSyndicatorDescription,
+  getSyndicatorLocation,
 } from "../lib/syndicator-logos";
 import {
   formatDealVolume,
@@ -386,7 +387,10 @@ export function SyndicatorProfile() {
                 <div className="flex items-center">
                   <MapPin className="h-5 w-5 mr-1" />
                   <span>
-                    {formatLocation(syndicator.city, syndicator.state) || "Location not listed"}
+                    {formatLocation(
+                      getSyndicatorLocation(syndicator.company_name, syndicator.city || "", syndicator.state || "").city,
+                      getSyndicatorLocation(syndicator.company_name, syndicator.city || "", syndicator.state || "").state
+                    ) || "Location not listed"}
                   </span>
                 </div>
                 <div className="flex items-center">
@@ -397,7 +401,9 @@ export function SyndicatorProfile() {
                   <span className="text-white">
                     {reviews.length > 0
                       ? `${averageRating} EquityMD rating from ${reviews.length} review${reviews.length === 1 ? "" : "s"}`
-                      : "No investor reviews yet"}
+                      : syndicator.google_rating
+                        ? `Google rating ${Number(syndicator.google_rating).toFixed(1)}${syndicator.google_review_count ? ` from ${Number(syndicator.google_review_count).toLocaleString()} Google reviews` : ""}`
+                        : "No investor reviews yet"}
                   </span>
                 </div>
                 {syndicator.years_in_business ? (
@@ -963,13 +969,13 @@ export function SyndicatorProfile() {
                   )}
                   {syndicator.google_rating != null && (
                     <div className="flex items-center justify-between">
-                      <span className="text-sm text-gray-600">Google</span>
+                      <span className="text-sm text-gray-600">Google rating</span>
                       <span className="flex items-center gap-1 font-medium text-blue-600">
                         <Star className="h-4 w-4" fill="currentColor" />
                         {Number(syndicator.google_rating).toFixed(1)}
                         {syndicator.google_review_count != null && (
                           <span className="text-gray-500 text-sm">
-                            ({syndicator.google_review_count.toLocaleString()})
+                            from {syndicator.google_review_count.toLocaleString()} Google reviews
                           </span>
                         )}
                       </span>
