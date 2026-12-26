@@ -1,3 +1,5 @@
+import verifiedLogos from '../data/verified-syndicator-logos.json';
+
 // Temporary syndicator logo mapping until database can be updated via admin access
 const SYNDICATOR_LOGO_MAP: Record<string, string> = {
   'Sutera Properties': `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/syndicatorlogos/sutera.png`,
@@ -53,6 +55,11 @@ export function getSyndicatorLogo(companyName: string, currentLogoUrl?: string |
       return `${import.meta.env.VITE_SUPABASE_URL}${currentLogoUrl}`;
     }
     return currentLogoUrl;
+  }
+
+  const verified = (verifiedLogos as Record<string, string>)[companyName];
+  if (verified) {
+    return verified;
   }
 
   return null;

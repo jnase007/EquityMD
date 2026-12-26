@@ -6,7 +6,8 @@ import { Footer } from '../components/Footer';
 import { SEO, ItemListSchema } from '../components/SEO';
 import { FAQSection } from '../components/FAQSection';
 import { AuthModal } from '../components/AuthModal';
-import { getSyndicatorLogo, getSyndicatorLocation } from '../lib/syndicator-logos';
+import { getSyndicatorLocation } from '../lib/syndicator-logos';
+import { SyndicatorMark } from '../components/SyndicatorMark';
 import { LoadingSkeleton } from '../components/LoadingSkeleton';
 import { supabase } from '../lib/supabase';
 import { useAuthStore } from '../lib/store';
@@ -517,21 +518,11 @@ export function Directory() {
                       </div>
 
                       <div className="flex items-center gap-4 mb-4">
-                        {getSyndicatorLogo(syndicator.company_name, syndicator.company_logo_url) ? (
-                          <img
-                            src={getSyndicatorLogo(syndicator.company_name, syndicator.company_logo_url)!}
-                            alt={syndicator.company_name}
-                            loading="lazy"
-                            decoding="async"
-                            className="w-16 h-16 object-contain rounded-xl border bg-white p-1"
-                          />
-                        ) : (
-                          <div className="w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-800 rounded-xl flex items-center justify-center">
-                            <span className="text-white font-bold text-lg">
-                              {syndicator.company_name.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase()}
-                            </span>
-                          </div>
-                        )}
+                        <SyndicatorMark
+                          companyName={syndicator.company_name}
+                          logoUrl={syndicator.company_logo_url}
+                          className="w-16 h-16 rounded-xl border p-1"
+                        />
                         <div className="flex-1 min-w-0">
                           <h3 className="font-bold text-gray-900 text-lg leading-snug">{syndicator.company_name}</h3>
                           <LocationLine syndicator={syndicator} />
@@ -704,21 +695,11 @@ export function Directory() {
                   className="bg-white rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-blue-200 transition-all duration-300 p-6 border border-gray-100 group"
                 >
                   <div className="flex items-center gap-4 mb-4">
-                    {getSyndicatorLogo(syndicator.company_name, syndicator.company_logo_url) ? (
-                      <img
-                        src={getSyndicatorLogo(syndicator.company_name, syndicator.company_logo_url)!}
-                        alt={syndicator.company_name}
-                        loading="lazy"
-                        decoding="async"
-                        className="w-14 h-14 object-contain rounded-xl"
-                      />
-                    ) : (
-                      <div className="w-14 h-14 bg-gradient-to-br from-blue-600 to-blue-800 rounded-xl flex items-center justify-center">
-                        <span className="text-white font-bold text-lg">
-                          {syndicator.company_name.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase()}
-                        </span>
-                      </div>
-                    )}
+                    <SyndicatorMark
+                      companyName={syndicator.company_name}
+                      logoUrl={syndicator.company_logo_url}
+                      className="w-14 h-14 rounded-xl"
+                    />
                     <div className="flex-1 min-w-0">
                       <h3 className="font-bold text-gray-900 truncate group-hover:text-emerald-600 transition">{syndicator.company_name}</h3>
                       <LocationLine syndicator={syndicator} compact />
@@ -747,7 +728,17 @@ export function Directory() {
                     </div>
                   )}
                   {markets.length > 0 && (
-                    <p className="text-xs text-gray-500 mb-4">Markets: {markets.join(', ')}</p>
+                    <p className="text-xs text-gray-500 mb-2">Markets: {markets.join(', ')}</p>
+                  )}
+                  {uniqueLabels(syndicator.certifications, 3).length > 0 && (
+                    <p className="text-xs text-gray-500 mb-2">
+                      Certifications: {uniqueLabels(syndicator.certifications, 3).join(', ')}
+                    </p>
+                  )}
+                  {syndicator.website_url && (
+                    <p className="text-xs text-gray-500 mb-4 truncate">
+                      Website: {syndicator.website_url.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+                    </p>
                   )}
 
                   <div className="flex items-center justify-end pt-3 border-t border-gray-100">
@@ -774,21 +765,11 @@ export function Directory() {
                   className="block bg-white rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 hover:border-blue-200 transition-all duration-300 p-6 border border-gray-100 group"
                 >
                   <div className="flex gap-6">
-                    {getSyndicatorLogo(syndicator.company_name, syndicator.company_logo_url) ? (
-                      <img
-                        src={getSyndicatorLogo(syndicator.company_name, syndicator.company_logo_url)!}
-                        alt={syndicator.company_name}
-                        loading="lazy"
-                        decoding="async"
-                        className="w-24 h-24 object-contain rounded-xl flex-shrink-0"
-                      />
-                    ) : (
-                      <div className="w-24 h-24 bg-gradient-to-br from-blue-600 to-blue-800 rounded-xl flex items-center justify-center flex-shrink-0">
-                        <span className="text-white font-bold text-lg">
-                          {syndicator.company_name.split(' ').map(w => w[0]).join('').slice(0, 2).toUpperCase()}
-                        </span>
-                      </div>
-                    )}
+                    <SyndicatorMark
+                      companyName={syndicator.company_name}
+                      logoUrl={syndicator.company_logo_url}
+                      className="w-24 h-24 rounded-xl flex-shrink-0"
+                    />
 
                     <div className="flex-grow min-w-0">
                       <div className="flex justify-between items-start gap-4">

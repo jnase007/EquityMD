@@ -41,10 +41,10 @@ import { supabase } from "../lib/supabase";
 import { Footer } from "../components/Footer";
 import { RelatedLinks } from "../components/RelatedLinks";
 import {
-  getSyndicatorLogo,
   getSyndicatorDescription,
   getSyndicatorLocation,
 } from "../lib/syndicator-logos";
+import { SyndicatorMark } from "../components/SyndicatorMark";
 import {
   formatDealVolume,
   formatLocation,
@@ -357,25 +357,11 @@ export function SyndicatorProfile() {
         <div className="max-w-7xl mx-auto px-4 py-12 relative">
           <div className="flex flex-col md:flex-row items-start gap-8">
             <div className="flex-shrink-0">
-              {getSyndicatorLogo(
-                syndicator.company_name,
-                syndicator.company_logo_url
-              ) ? (
-                <img
-                  src={
-                    getSyndicatorLogo(
-                      syndicator.company_name,
-                      syndicator.company_logo_url
-                    )!
-                  }
-                  alt={syndicator.company_name}
-                  className="w-28 h-28 object-contain rounded-2xl bg-white p-3 shadow-xl"
-                />
-              ) : (
-                <div className="w-28 h-28 bg-white/20 backdrop-blur rounded-2xl flex items-center justify-center">
-                  <Building2 className="w-14 h-14 text-white" />
-                </div>
-              )}
+              <SyndicatorMark
+                companyName={syndicator.company_name}
+                logoUrl={syndicator.company_logo_url}
+                className="w-28 h-28 rounded-2xl p-3 shadow-xl"
+              />
             </div>
 
             <div className="flex-grow">
@@ -516,7 +502,10 @@ export function SyndicatorProfile() {
               {(uniqueLabels(syndicator.specialties, 8).length > 0 ||
                 uniqueLabels(syndicator.investment_focus, 8).length > 0 ||
                 uniqueLabels(syndicator.target_markets, 8).length > 0 ||
+                uniqueLabels(syndicator.certifications, 8).length > 0 ||
+                uniqueLabels(syndicator.notable_projects, 6).length > 0 ||
                 formatMinInvestment(syndicator.min_investment) ||
+                syndicator.website_url ||
                 syndicator.team_size > 0) && (
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-2">
                   {uniqueLabels(syndicator.investment_focus, 8).length > 0 && (
@@ -558,7 +547,27 @@ export function SyndicatorProfile() {
                   {syndicator.team_size > 0 && (
                     <div>
                       <div className="text-sm text-gray-500 mb-1">Team size</div>
-                      <p className="font-semibold text-gray-900">{syndicator.team_size}</p>
+                      <p className="font-semibold text-gray-900">{syndicator.team_size} people listed</p>
+                    </div>
+                  )}
+                  {uniqueLabels(syndicator.certifications, 8).length > 0 && (
+                    <div>
+                      <div className="text-sm text-gray-500 mb-1">Certifications</div>
+                      <p className="text-gray-700">{uniqueLabels(syndicator.certifications, 8).join(", ")}</p>
+                    </div>
+                  )}
+                  {uniqueLabels(syndicator.notable_projects, 6).length > 0 && (
+                    <div>
+                      <div className="text-sm text-gray-500 mb-1">Notable projects listed</div>
+                      <p className="text-gray-700">{uniqueLabels(syndicator.notable_projects, 6).join(", ")}</p>
+                    </div>
+                  )}
+                  {syndicator.website_url && (
+                    <div>
+                      <div className="text-sm text-gray-500 mb-1">Website</div>
+                      <a href={syndicator.website_url} target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline">
+                        {syndicator.website_url.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+                      </a>
                     </div>
                   )}
                 </div>
@@ -1063,19 +1072,11 @@ export function SyndicatorProfile() {
                 to={`/syndicators/${s.slug || s.company_name?.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
                 className="bg-white rounded-xl shadow-md p-4 hover:shadow-lg transition flex items-center gap-4"
               >
-                {getSyndicatorLogo(s.company_name, s.company_logo_url) ? (
-                  <img
-                    src={getSyndicatorLogo(s.company_name, s.company_logo_url)!}
-                    alt={s.company_name}
-                    className="w-12 h-12 object-contain rounded-lg"
-                  />
-                ) : (
-                  <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-800 rounded-lg flex items-center justify-center">
-                    <span className="text-white font-bold text-xs">
-                      {s.company_name?.split(' ').map((w: string) => w[0]).join('').slice(0, 2).toUpperCase()}
-                    </span>
-                  </div>
-                )}
+                <SyndicatorMark
+                  companyName={s.company_name}
+                  logoUrl={s.company_logo_url}
+                  className="w-12 h-12 rounded-lg"
+                />
                 <div className="flex-1 min-w-0">
                   <div className="font-semibold text-gray-900 truncate">{s.company_name}</div>
                   <div className="text-sm text-gray-500 flex items-center gap-1">
