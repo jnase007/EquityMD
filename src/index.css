@@ -11,6 +11,16 @@ html, body {
   max-width: 100vw;
 }
 
+body.cookie-banner-visible {
+  padding-bottom: 8.5rem;
+}
+
+@media (min-width: 640px) {
+  body.cookie-banner-visible {
+    padding-bottom: 8rem;
+  }
+}
+
 /* Ensure all containers don't overflow - except navbar containers */
 .max-w-7xl:not(.navbar-container), 
 .max-w-6xl:not(.navbar-container), 

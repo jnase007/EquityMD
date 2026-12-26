@@ -1,3 +1,5 @@
+import verifiedLogos from '../data/verified-syndicator-logos.json';
+
 // Temporary syndicator logo mapping until database can be updated via admin access
 const SYNDICATOR_LOGO_MAP: Record<string, string> = {
   'Sutera Properties': `${import.meta.env.VITE_SUPABASE_URL}/storage/v1/object/public/syndicatorlogos/sutera.png`,
@@ -55,6 +57,11 @@ export function getSyndicatorLogo(companyName: string, currentLogoUrl?: string |
     return currentLogoUrl;
   }
 
+  const verified = (verifiedLogos as Record<string, string>)[companyName];
+  if (verified) {
+    return verified;
+  }
+
   return null;
 }
 
@@ -65,10 +72,11 @@ export function getSyndicatorLocation(companyName: string, currentCity?: string,
     return override;
   }
 
-  // Return current location or defaults
+  // Return stored location values only. Callers should hide empty fields
+  // instead of showing placeholder city/state text.
   return {
-    city: currentCity || 'Unknown',
-    state: currentState || 'Unknown'
+    city: currentCity || '',
+    state: currentState || ''
   };
 }
 

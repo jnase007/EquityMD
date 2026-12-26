@@ -15,6 +15,15 @@ export function FeedbackWedge() {
     type: 'feedback' as 'feedback' | 'bug' | 'feature' | 'question',
     message: '',
   });
+  const [cookieBannerVisible, setCookieBannerVisible] = useState(false);
+
+  useEffect(() => {
+    const sync = () => setCookieBannerVisible(document.body.classList.contains('cookie-banner-visible'));
+    sync();
+    const observer = new MutationObserver(sync);
+    observer.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    return () => observer.disconnect();
+  }, []);
 
   // Pre-fill from profile
   useEffect(() => {
@@ -97,13 +106,14 @@ export function FeedbackWedge() {
       {!isOpen && (
         <button
           onClick={() => setIsOpen(true)}
-          className="fixed right-0 top-1/2 -translate-y-1/2 z-50 bg-sky-500 hover:bg-sky-600 text-white px-2 py-4 rounded-l-lg shadow-lg transition-all duration-200 hover:px-3 group"
-          style={{ writingMode: 'vertical-rl', textOrientation: 'mixed' }}
+          className={`fixed z-50 bg-sky-500 hover:bg-sky-600 text-white shadow-lg transition-all duration-200 group left-3 bottom-4 rounded-full px-3 py-3 sm:left-auto sm:right-0 sm:bottom-auto sm:top-1/2 sm:-translate-y-1/2 sm:rounded-none sm:rounded-l-lg sm:px-2 sm:py-4 sm:hover:px-3 ${cookieBannerVisible ? 'hidden sm:block' : ''}`}
+          style={{ writingMode: undefined }}
           aria-label="Send feedback"
         >
-          <span className="flex items-center gap-2 text-sm font-medium">
-            <MessageSquare size={16} className="rotate-90" />
-            Feedback
+          <span className="flex items-center gap-2 text-sm font-medium sm:[writing-mode:vertical-rl]">
+            <MessageSquare size={16} className="sm:rotate-90" />
+            <span className="hidden sm:inline">Feedback</span>
+            <span className="sm:hidden">Feedback</span>
           </span>
         </button>
       )}
