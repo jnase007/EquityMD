@@ -3,157 +3,655 @@
 
   <url>
     <loc>https://equitymd.com/</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://equitymd.com/find</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://equitymd.com/directory</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://equitymd.com/blog</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/how-it-works</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/about</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/contact</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/pricing</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/rankings</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/rankings/best-multifamily-syndicators</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/rankings/best-syndicators-for-beginners</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/rankings/highest-rated-syndicators</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/rankings/most-experienced-syndicators</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/rankings/top-syndicators-texas</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/rankings/top-syndicators-california</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/rankings/top-syndicators-florida</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/glossary</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/due-diligence</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/education/what-is-irr</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/education/what-is-real-estate-syndication</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/education/what-is-preferred-equity</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/education/apartment-syndication-guide</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/education/real-estate-crowdfunding-vs-syndication</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/success-stories</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/new-pricing</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/success-stories</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/depreciation-real-estate-benefits-in-multifamily-investing-vcyc</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/essential-property-manager-metrics-for-apartment-investors-r56q</loc>
+    <lastmod>2026-09-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-cost-segregation-boosts-passive-investor-returns-ry61</loc>
+    <lastmod>2026-09-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/syndication-vs-reits-complete-comparison-guide-6nsl</loc>
+    <lastmod>2026-09-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/class-a-vs-b-vs-c-apartments-investment-guide-foif</loc>
+    <lastmod>2026-09-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-dscr-affects-multifamily-loan-eligibility-ps72</loc>
+    <lastmod>2026-09-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/syndication-minimum-investment-guide-for-beginners-fagz</loc>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/ltv-multifamily-loan-to-value-ratios-explained-dhjs</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/syndication-exit-strategies-for-multifamily-investors-nzcq</loc>
+    <lastmod>2026-09-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/accredited-investor-requirements-for-real-estate-investing-xy9h</loc>
+    <lastmod>2026-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/syndication-red-flags-to-avoid-in-apartment-deals-5zhe</loc>
+    <lastmod>2026-09-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/effective-tenant-retention-strategies-for-apartment-owners-sqaa</loc>
+    <lastmod>2026-09-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/passive-real-estate-investing-beginners-apartment-guide-y9gv</loc>
+    <lastmod>2026-09-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-interest-rates-affect-multifamily-valuations-wco0</loc>
+    <lastmod>2026-09-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/ltv-multifamily-ratios-explained-for-investors-nxdr</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/syndication-sale-what-passive-investors-need-to-know-2ed9</loc>
+    <lastmod>2026-09-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/class-a-b-c-apartments-investment-differences-tgok</loc>
+    <lastmod>2026-09-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/strategies-for-building-a-diversified-real-estate-portfolio-3si6</loc>
+    <lastmod>2026-09-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-to-verify-syndicator-claims-in-multifamily-deals-ws7w</loc>
+    <lastmod>2026-09-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/syndication-exit-strategies-for-apartment-investors-ja72</loc>
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/agency-debt-vs-bridge-loans-in-multifamily-acquisitions-qwbg</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/the-complete-guide-to-evaluating-multifamily-deals-letc</loc>
+    <lastmod>2026-09-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/understanding-how-interest-rates-affect-multifamily-valuatio-rlew</loc>
+    <lastmod>2026-09-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/real-estate-allocation-strategies-for-syndication-investors-xvg9</loc>
+    <lastmod>2026-09-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-to-identify-the-best-multifamily-markets-for-investing-970z</loc>
+    <lastmod>2026-09-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/accredited-investor-requirements-for-multifamily-investing-dvey</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/accredited-investor-requirements-for-apartment-deals-2l4i</loc>
+    <lastmod>2026-09-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/cash-on-cash-return-calculation-for-apartment-investors-ro7b</loc>
+    <lastmod>2026-09-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/refinance-vs-sale-in-apartment-syndications-qjx0</loc>
+    <lastmod>2026-09-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/refinance-vs-sale-multifamily-syndication-exits-9p7x</loc>
+    <lastmod>2026-08-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/what-happens-in-a-syndication-sale-for-investors-cyff</loc>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/identifying-syndication-red-flags-in-multifamily-deals-h9t8</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-apartment-syndication-works-step-by-step-guide-s03o</loc>
+    <lastmod>2026-08-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/refinance-vs-sale-syndication-exit-strategies-00zp</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/market-due-diligence-checklist-for-apartment-investments-60cm</loc>
+    <lastmod>2026-08-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-to-analyze-apartment-cap-rates-across-markets-gyra</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/property-manager-metrics-for-multifamily-success-logl</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/the-impact-of-value-add-renovations-on-apartment-noi-qxk6</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/equity-multiple-real-estate-how-to-evaluate-returns-bzhv</loc>
+    <lastmod>2026-08-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/third-party-vs-in-house-multifamily-property-management-g9r0</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/1031-exchange-strategies-for-syndication-investors-r19q</loc>
+    <lastmod>2026-08-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/depreciation-real-estate-benefits-in-multifamily-investing-5aiq</loc>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/real-estate-allocation-strategies-for-syndication-investors-q7uk</loc>
+    <lastmod>2026-08-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/syndication-sale-what-multifamily-investors-should-expect-u1cm</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-value-add-renovations-increase-multifamily-noi-6bn3</loc>
+    <lastmod>2026-08-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/agency-debt-vs-bridge-loans-in-multifamily-acquisitions-il3i</loc>
+    <lastmod>2026-08-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-a-syndication-sale-works-for-passive-apartment-investors-iic1</loc>
+    <lastmod>2026-08-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/tax-benefits-of-apartment-syndication-investments-fhwc</loc>
+    <lastmod>2026-08-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-to-analyze-apartment-cap-rates-by-market-3uhe</loc>
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/agency-debt-vs-bridge-loans-for-multifamily-properties-pgbt</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/depreciation-benefits-in-multifamily-real-estate-ufk8</loc>
+    <lastmod>2026-08-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/core-vs-value-add-multifamily-investment-strategies-i9rm</loc>
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/third-party-vs-in-house-property-management-comparison-y22h</loc>
+    <lastmod>2026-08-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/depreciation-benefits-in-multifamily-real-estate-explained-d0nw</loc>
+    <lastmod>2026-08-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/economic-indicators-real-estate-investors-must-know-93k1</loc>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-to-build-a-diversified-real-estate-portfolio-k6lk</loc>
+    <lastmod>2026-08-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/value-add-multifamily-vs-core-investment-strategies-bwsg</loc>
+    <lastmod>2026-08-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/real-estate-development-ground-up-vs-stabilized-acquisitions-wlhs</loc>
+    <lastmod>2026-08-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/ppm-real-estate-essential-guide-for-accredited-investors-tuei</loc>
+    <lastmod>2026-08-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/understanding-equity-multiple-in-real-estate-syndications-pfqy</loc>
+    <lastmod>2026-08-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/ppm-real-estate-guide-for-syndication-investors-u1u5</loc>
+    <lastmod>2026-07-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/depreciation-benefits-for-multifamily-real-estate-investors-0dkz</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/passive-multifamily-investing-benefits-for-busy-professional-csru</loc>
+    <lastmod>2026-07-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/waterfall-structure-in-apartment-syndications-2r7a</loc>
+    <lastmod>2026-07-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/understanding-ltv-ratios-in-multifamily-financing-e789</loc>
+    <lastmod>2026-07-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/real-estate-allocation-strategies-in-apartment-syndications-6627</loc>
+    <lastmod>2026-07-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-to-verify-syndicator-claims-in-multifamily-deals-n8jc</loc>
+    <lastmod>2026-07-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/syndication-minimum-investment-for-first-time-buyers-koxk</loc>
+    <lastmod>2026-07-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/tax-benefits-of-apartment-syndication-investments-diu7</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/analyzing-apartment-cap-rates-by-market-conditions-nuio</loc>
+    <lastmod>2026-07-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/irr-real-estate-how-to-evaluate-syndication-returns-bmyh</loc>
+    <lastmod>2026-07-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/syndication-fees-in-multifamily-investing-explained-7ebi</loc>
+    <lastmod>2026-07-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/how-value-add-renovations-increase-apartment-noi-ks4t</loc>
+    <lastmod>2026-07-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/irr-real-estate-syndications-calculating-investor-returns-nsmt</loc>
+    <lastmod>2026-07-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/understanding-interest-rate-caps-in-apartment-loans-3tqi</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/ppm-real-estate-essential-guide-for-syndication-investors-nson</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/syndication-vs-reits-a-complete-comparison-guide-cfit</loc>
+    <lastmod>2026-07-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/refinance-vs-sale-for-multifamily-syndication-exits-uvjf</loc>
+    <lastmod>2026-07-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/a-guide-to-analyzing-apartment-cap-rates-by-market-7jyh</loc>
+    <lastmod>2026-07-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/depreciation-benefits-in-multifamily-real-estate-t5my</loc>
+    <lastmod>2026-07-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/economic-indicators-real-estate-investors-must-watch-vptj</loc>
+    <lastmod>2026-07-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/real-estate-development-vs-stabilized-acquisitions-f18p</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/blog/noi-calculation-guide-for-apartment-investors-ajx4</loc>
+    <lastmod>2026-07-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -747,7 +1245,7 @@
   </url>
   <url>
     <loc>https://equitymd.com/blog/top-syndication-red-flags-to-avoid-in-real-estate-deals-dfnh</loc>
-    <lastmod>2026-03-30</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -783,7 +1281,7 @@
   </url>
   <url>
     <loc>https://equitymd.com/blog/how-apartment-syndication-works-a-step-by-step-guide-ms9y</loc>
-    <lastmod>2026-03-22</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -795,7 +1293,7 @@
   </url>
   <url>
     <loc>https://equitymd.com/blog/passive-real-estate-investing-guide-to-apartment-syndication-vbq5</loc>
-    <lastmod>2026-03-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -903,7 +1401,7 @@
   </url>
   <url>
     <loc>https://equitymd.com/blog/understanding-irr-in-real-estate-syndications-a-guide-bnrj</loc>
-    <lastmod>2026-02-20</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -957,7 +1455,7 @@
   </url>
   <url>
     <loc>https://equitymd.com/blog/common-exit-strategies-in-apartment-syndications-explained-bot4</loc>
-    <lastmod>2026-02-03</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1095,7 +1593,7 @@
   </url>
   <url>
     <loc>https://equitymd.com/blog/how-much-is-the-syndication-minimum-investment-for-beginners</loc>
-    <lastmod>2026-01-04</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1146,6 +1644,36 @@
     <lastmod>2026-01-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/growit-inc-</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/red-wolf-golf-community-500-red-wolf-ltd-</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/zeus-equity-group</loc>
+    <lastmod>2026-07-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/k</loc>
+    <lastmod>2026-07-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/zeus-equity-group</loc>
+    <lastmod>2026-07-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/syndicators/brandastic-inc-v-2</loc>
@@ -1766,13 +2294,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/crossroads-capital</loc>
+    <loc>https://equitymd.com/syndicators/horizon-capital-re</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/horizon-capital-re</loc>
+    <loc>https://equitymd.com/syndicators/crossroads-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1790,7 +2318,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://equitymd.com/syndicators/spi-advisory-ir-</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/brad-sumrok-sumrok-capital</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/smartland-ir-</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://equitymd.com/syndicators/michael-blank-ir-</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/origin-investments-press-</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1808,24 +2360,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/smartland-ir-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/spi-advisory-ir-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/origin-investments-press-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/cadre-ir-</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -1833,12 +2367,6 @@
   </url>
   <url>
     <loc>https://equitymd.com/syndicators/avanath-capital-ir-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/caliber-ir-</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1856,7 +2384,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/brad-sumrok-sumrok-capital</loc>
+    <loc>https://equitymd.com/syndicators/caliber-ir-</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1874,30 +2402,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/capital-square-ir-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/wildhorn-capital-ir-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/lone-star-capital-ir-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/disrupt-equity-capital-markets-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/passiveinvesting-com-ir-</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -1910,7 +2414,25 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://equitymd.com/syndicators/disrupt-equity-capital-markets-</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/lone-star-capital-ir-</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://equitymd.com/syndicators/equitymultiple</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/wildhorn-capital-ir-</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1928,6 +2450,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://equitymd.com/syndicators/capital-square-ir-</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/ares-real-estate</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/forwardlane</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://equitymd.com/syndicators/kingdom-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -1940,43 +2480,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/investnext</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/forwardlane</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/ares-real-estate</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/appfolio-investment-management</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/angelo-gordon</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/cerberus-real-estate-capital</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/pacific-coast-capital-partners</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1988,31 +2492,25 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/broadmark-realty-capital</loc>
+    <loc>https://equitymd.com/syndicators/pacific-coast-capital-partners</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/realcrowd</loc>
+    <loc>https://equitymd.com/syndicators/cerberus-real-estate-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/lightstone-group</loc>
+    <loc>https://equitymd.com/syndicators/investnext</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/independence-realty-trust</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/nexpoint-advisors</loc>
+    <loc>https://equitymd.com/syndicators/appfolio-investment-management</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2024,32 +2522,20 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/udr-united-dominion-realty-trust-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/bluerock-residential-growth-reit</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/nelson-partners</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/avalonbay-communities</loc>
+    <loc>https://equitymd.com/syndicators/nexpoint-advisors</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/caliber</loc>
-    <lastmod>2026-06-27</lastmod>
+    <loc>https://equitymd.com/syndicators/realcrowd</loc>
+    <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2060,43 +2546,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/preferred-apartment-communities</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/maa-mid-america-apartment-communities-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/post-apartment-homes</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/equity-residential</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/essex-property-trust</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/avanath-capital-management</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/resia-ahs-residential-</loc>
+    <loc>https://equitymd.com/syndicators/independence-realty-trust</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2108,49 +2558,79 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/fairfield-residential</loc>
+    <loc>https://equitymd.com/syndicators/caliber</loc>
+    <lastmod>2026-06-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/bluerock-residential-growth-reit</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/kayne-anderson-real-estate</loc>
+    <loc>https://equitymd.com/syndicators/resia-ahs-residential-</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/kbs-real-estate-investment-trust</loc>
+    <loc>https://equitymd.com/syndicators/lightstone-group</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/bridge-investment-group</loc>
+    <loc>https://equitymd.com/syndicators/avalonbay-communities</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/steadfast-apartment-reit</loc>
+    <loc>https://equitymd.com/syndicators/udr-united-dominion-realty-trust-</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/apartment-management-consultants</loc>
+    <loc>https://equitymd.com/syndicators/broadmark-realty-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/bell-partners</loc>
+    <loc>https://equitymd.com/syndicators/avanath-capital-management</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/cole-credit-property-trust</loc>
+    <loc>https://equitymd.com/syndicators/essex-property-trust</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/equity-residential</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/post-apartment-homes</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/maa-mid-america-apartment-communities-</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/preferred-apartment-communities</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2162,55 +2642,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/oaktree-capital-management</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/harbor-group-international</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/morgan-properties</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/aimco</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/waterton-associates</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/goldoller-real-estate-investments</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/continental-properties</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/edr-education-realty-trust-</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/american-realty-capital-properties</loc>
+    <loc>https://equitymd.com/syndicators/kbs-real-estate-investment-trust</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2222,43 +2654,97 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/multifamilyu-neal-bawa</loc>
+    <loc>https://equitymd.com/syndicators/goldoller-real-estate-investments</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/canyon-capital-advisors</loc>
+    <loc>https://equitymd.com/syndicators/waterton-associates</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/apogee-capital</loc>
+    <loc>https://equitymd.com/syndicators/continental-properties</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/patriot-holdings</loc>
+    <loc>https://equitymd.com/syndicators/aimco</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/7e-investments</loc>
+    <loc>https://equitymd.com/syndicators/morgan-properties</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/dubroc-capital</loc>
+    <loc>https://equitymd.com/syndicators/harbor-group-international</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/victor-menasce-y-street-capital</loc>
+    <loc>https://equitymd.com/syndicators/kayne-anderson-real-estate</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/oaktree-capital-management</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/edr-education-realty-trust-</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/apartment-management-consultants</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/cole-credit-property-trust</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/bridge-investment-group</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/fairfield-residential</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/american-realty-capital-properties</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/steadfast-apartment-reit</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/bell-partners</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2270,7 +2756,67 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://equitymd.com/syndicators/dubroc-capital</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/multifamilyu-neal-bawa</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/7e-investments</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/patriot-holdings</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/apogee-capital</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/victor-menasce-y-street-capital</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/canyon-capital-advisors</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://equitymd.com/syndicators/praxis-capital-ir-</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/michael-blank</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/mission-bay-capital-partners</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/realtymogul</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2282,37 +2828,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/smartland</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/the-richman-group</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/apartment-investing</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/fundrise</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/spi-advisory</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/crowdstreet</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2342,13 +2858,19 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/realtymogul</loc>
+    <loc>https://equitymd.com/syndicators/the-richman-group</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/mission-bay-capital-partners</loc>
+    <loc>https://equitymd.com/syndicators/spi-advisory</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/crowdstreet</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2360,7 +2882,79 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/michael-blank</loc>
+    <loc>https://equitymd.com/syndicators/smartland</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/apartment-investing</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/origin-investments</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/vinney-chopra-moneil-investment-group</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/viking-capital</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/mc-companies</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/trion-properties</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/mlg-capital</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/gatsby-investment</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/spartan-investment-group</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/gsh-real-estate</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/realwealth</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/blue-lake-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2378,79 +2972,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/blue-lake-capital</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/buchannan-street-partners</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/mlg-capital</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/origin-investments</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/realwealth</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/gsh-real-estate</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/ashcroft-capital-ir-</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/gatsby-investment</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/vinney-chopra-moneil-investment-group</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/spartan-investment-group</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/trion-properties</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/mc-companies</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/viking-capital</loc>
+    <loc>https://equitymd.com/syndicators/buchannan-street-partners</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2464,12 +2992,6 @@
   <url>
     <loc>https://equitymd.com/syndicators/sutera-properties</loc>
     <lastmod>2026-07-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/transcend-equity</loc>
-    <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2516,7 +3038,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/pinnacle-multifamily-group</loc>
+    <loc>https://equitymd.com/syndicators/tristar-multifamily</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2528,7 +3050,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/legacy-wealth-holdings</loc>
+    <loc>https://equitymd.com/syndicators/mckenna-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2540,19 +3062,13 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://equitymd.com/syndicators/pinnacle-multifamily-group</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://equitymd.com/syndicators/sage-investment-group</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/mckenna-capital</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/high-return-real-estate</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2564,7 +3080,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/tristar-multifamily</loc>
+    <loc>https://equitymd.com/syndicators/high-return-real-estate</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/legacy-wealth-holdings</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2576,55 +3098,19 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/haven-capital</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/vantage-apartments-group</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/elevate-commercial-investment-group</loc>
+    <loc>https://equitymd.com/syndicators/haven-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/noble-capital</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/passiveinvesting-com</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/verivest</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/praxis-capital</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/redline-equity</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/peoples-capital-group</loc>
+    <loc>https://equitymd.com/syndicators/transcend-equity</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2636,7 +3122,43 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://equitymd.com/syndicators/reliant-real-estate-management</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/elevate-commercial-investment-group</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://equitymd.com/syndicators/quattro-capital</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/verivest</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/peoples-capital-group</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/passiveinvesting-com</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/redline-equity</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2666,55 +3188,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/reliant-real-estate-management</loc>
+    <loc>https://equitymd.com/syndicators/praxis-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/disrupt-equity</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/aspen-funds</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/bakerson</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/jake-and-gino</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/goodegg-investments</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/capital-square-1031</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/wildhorn-capital</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/graceada-partners</loc>
+    <loc>https://equitymd.com/syndicators/noble-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2726,7 +3206,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/left-field-investors</loc>
+    <loc>https://equitymd.com/syndicators/graceada-partners</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2738,13 +3218,43 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/rise48-equity</loc>
+    <loc>https://equitymd.com/syndicators/wildhorn-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/bam-capital</loc>
+    <loc>https://equitymd.com/syndicators/aspen-funds</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/capital-square-1031</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/goodegg-investments</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/jake-and-gino</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/disrupt-equity</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/bakerson</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2756,14 +3266,20 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/sylvis-capital</loc>
-    <lastmod>2025-08-29</lastmod>
+    <loc>https://equitymd.com/syndicators/left-field-investors</loc>
+    <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/ziff-real-estate-zrp-partners</loc>
-    <lastmod>2025-08-29</lastmod>
+    <loc>https://equitymd.com/syndicators/bam-capital</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/rise48-equity</loc>
+    <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2798,7 +3314,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/pnc-real-estate</loc>
+    <loc>https://equitymd.com/syndicators/sylvis-capital</loc>
     <lastmod>2025-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2816,19 +3332,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/starwood-capital-group</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/jll-income-property-trust</loc>
+    <loc>https://equitymd.com/syndicators/ziff-real-estate-zrp-partners</loc>
     <lastmod>2025-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/walker-dunlop</loc>
+    <loc>https://equitymd.com/syndicators/pnc-real-estate</loc>
     <lastmod>2025-08-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2846,13 +3356,31 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://equitymd.com/syndicators/walker-dunlop</loc>
+    <lastmod>2025-08-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/jll-income-property-trust</loc>
+    <lastmod>2025-08-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/starwood-capital-group</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://equitymd.com/syndicators/starboard-realty-advisors</loc>
     <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/hunt-capital-partners</loc>
+    <loc>https://equitymd.com/syndicators/37th-parallel-properties</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2870,31 +3398,19 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/wnc</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/37th-parallel-properties</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/prologis</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/nuveen-real-estate</loc>
+    <loc>https://equitymd.com/syndicators/hunt-capital-partners</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/cardone-capital</loc>
+    <loc>https://equitymd.com/syndicators/wnc</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2906,7 +3422,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/dlp-capital</loc>
+    <loc>https://equitymd.com/syndicators/cardone-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2918,13 +3434,25 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/horizon-investment-group</loc>
+    <loc>https://equitymd.com/syndicators/nuveen-real-estate</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/dlp-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/syndicators/evergreen-residential</loc>
+    <lastmod>2026-03-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/syndicators/horizon-investment-group</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2942,548 +3470,560 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://equitymd.com/deals/red-wolf-golf-community-15m-equity-capital-back-first-then-15-of-project-profit-806-lot-golf-community-huffman-harris-county-tx</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/deals/lake-jackson-medical-plaza</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://equitymd.com/deals/value-add-multifamily-nashville-tn-msa</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/deals/caldwell-storage</loc>
-    <lastmod>2026-06-27</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/deals/multifamily-adu-opportunity</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/deals/orange-county-pref-equity-offering</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/deals/san-diego-multi-family-offering</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://equitymd.com/deals/orange-county-pref-equity-offering</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/deals/newport-beach-residential-offering</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/alabama</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/alaska</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/arizona</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/arkansas</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/california</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/colorado</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/connecticut</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/delaware</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/florida</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/georgia</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/hawaii</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/idaho</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/illinois</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/indiana</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/iowa</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/kansas</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/kentucky</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/louisiana</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/maine</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/maryland</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/massachusetts</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/michigan</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/minnesota</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/mississippi</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/missouri</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/montana</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/nebraska</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/nevada</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/new-hampshire</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/new-jersey</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/new-mexico</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/new-york</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/north-carolina</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/north-dakota</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/ohio</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/oklahoma</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/oregon</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/pennsylvania</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/rhode-island</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/south-carolina</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/south-dakota</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/tennessee</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/texas</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/utah</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/vermont</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/virginia</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/washington</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/west-virginia</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/wisconsin</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports/wyoming</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/austin</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/nashville</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/salt-lake-city</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/dallas</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/phoenix</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/atlanta</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/tampa</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/charlotte</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/denver</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/raleigh</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/orlando</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/houston</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/san-antonio</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/jacksonville</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/miami</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/las-vegas</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/columbus</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/indianapolis</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/scottsdale</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/boise</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/huntsville</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/knoxville</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/greenville-sc</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/chattanooga</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/cities/tucson</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/market-reports</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/education</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/resources/calculator</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/market-map</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://equitymd.com/compare</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://equitymd.com/legal/privacy</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://equitymd.com/legal/terms</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://equitymd.com/legal/disclaimer</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://equitymd.com/legal/accreditation</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://equitymd.com/legal/compliance</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

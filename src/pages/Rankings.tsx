@@ -128,10 +128,10 @@ export function Rankings() {
   const meta = category && RANKING_CATEGORIES[category]
     ? RANKING_CATEGORIES[category]
     : {
-        title: 'Best Real Estate Syndicators 2026 — Top Rated & Reviewed | EquityMD',
-        description: 'Compare the top real estate syndicators ranked by investor reviews, track record, and deal volume. Updated for 2026.',
+        title: 'Real Estate Syndication Companies',
+        description: 'Compare real estate syndication companies and multifamily syndicators using stored investor ratings, years in business, and deal details where those fields are listed.',
         faqs: [
-          { question: 'How are syndicators ranked?', answer: 'We rank syndicators by investor ratings, years in business, deal volume, and other factors. Use our directory to filter and sort.' },
+          { question: 'How are syndicators ranked?', answer: 'This page lists verified syndicators using stored investor ratings where a rating exists. It is a comparison list, not a guarantee of future results. Use the directory to filter by market, specialty, and minimum investment.' },
           { question: 'What is a real estate syndicator?', answer: 'A syndicator (sponsor) finds, acquires, and manages real estate investments on behalf of passive investors.' },
         ],
       };
@@ -156,7 +156,7 @@ export function Rankings() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-blue-50">
       <SEO
-        title={`Best ${category ? category.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()) : 'Real Estate'} Syndicators 2026 — Top Rated & Reviewed | EquityMD`}
+        title={category ? `${title} | EquityMD` : 'Real Estate Syndication Companies and Syndicators | EquityMD'}
         description={description}
         canonical={`https://equitymd.com/rankings${category ? `/${category}` : ''}`}
       />
@@ -173,7 +173,12 @@ export function Rankings() {
         <h1 className="text-3xl lg:text-4xl font-bold text-gray-900 mt-6 mb-4">
           {title}
         </h1>
-        <p className="text-gray-600 mb-10">{description}</p>
+        <p className="text-gray-600 mb-4">{description}</p>
+        <p className="text-gray-700 mb-10">
+          Real estate syndicators are the sponsors who find, finance, and manage a deal for passive investors.
+          Use this list to compare companies, then open a profile for the details that firm has stored.
+          For the full set of listed firms, use the <Link to="/directory" className="text-blue-700 underline">syndicator directory</Link>.
+        </p>
 
         {loading ? (
           <div className="space-y-4">

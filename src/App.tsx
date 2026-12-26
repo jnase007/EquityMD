@@ -79,6 +79,7 @@ import { StateMarketReport } from './pages/resources/market-reports/[state]';
 import { CityMarketReport } from './pages/cities/[city]';
 // import { CityDeals } from './pages/CityDeals';
 import { Education } from './pages/resources/Education';
+import { EducationGuide } from './pages/resources/EducationGuide';
 import { Glossary } from './pages/resources/Glossary';
 import { Privacy } from './pages/legal/Privacy';
 import { Terms } from './pages/legal/Terms';
@@ -647,6 +648,7 @@ export default function App() {
           path="/resources/education" 
           element={authLoading ? <MinimalLoadingFallback /> : (requireAuth && !user ? <Navigate to="/" /> : <Education />)} 
         />
+        <Route path="/resources/education/:guide" element={<EducationGuide />} />
         <Route 
           path="/market-map" 
           element={authLoading ? <MinimalLoadingFallback /> : (requireAuth && !user ? <Navigate to="/" /> : <MarketMap />)} 

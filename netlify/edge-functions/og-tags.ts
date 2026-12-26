@@ -1,4 +1,5 @@
 import type { Context } from "https://edge.netlify.com";
+import { blogCanonicalUrl } from "../../src/lib/blog-canonicals.ts";
 
 const SUPABASE_URL = Deno.env.get("VITE_SUPABASE_URL") || "https://fzacguhxadpvjrmycwes.supabase.co";
 const SUPABASE_ANON_KEY = Deno.env.get("VITE_SUPABASE_ANON_KEY") || Deno.env.get("SUPABASE_ANON_KEY") || "";
@@ -212,8 +213,8 @@ const STATIC_PAGES: Record<string, PageMeta> = {
 <p><a href="${SITE_URL}/find">Browse all deals</a> | <a href="${SITE_URL}/directory">View syndicators</a> | <a href="${SITE_URL}/how-it-works">How it works</a></p>`,
   },
   "/directory": {
-    title: "Real Estate Syndicator Directory | Verified CRE Sponsors | EquityMD",
-    description: "Browse 400+ verified real estate syndicators. Compare track records, reviews, minimum investments, and specialties. Free for investors.",
+    title: "Real Estate Syndicators and Syndication Companies | EquityMD",
+    description: "Compare real estate syndicators and multifamily syndication companies using stored markets, specialties, minimum investments, deal volume, and active deals.",
     canonical: `${SITE_URL}/directory`,
     bodyContent: ``,
     jsonLd: { "@context": "https://schema.org", "@type": "CollectionPage", "name": "Real Estate Syndicator Directory", "url": `${SITE_URL}/directory` },
@@ -561,14 +562,15 @@ const STATIC_PAGES: Record<string, PageMeta> = {
     },
   },
   "/resources/education/apartment-syndication-guide": {
-    title: "Apartment Syndication: Complete Guide for Investors | EquityMD",
-    description: "Complete guide to apartment syndication investing. Learn how multifamily syndications work, typical deal structures, returns, tax advantages, and how to evaluate apartment deals.",
+    title: "Apartment Syndication and Multifamily Syndication Guide | EquityMD",
+    description: "Apartment syndication, also called multifamily syndication, is how passive investors buy into apartment communities with a sponsor. Learn the structure, minimums, risks, and exits.",
     canonical: `${SITE_URL}/resources/education/apartment-syndication-guide`,
     bodyContent: `
-<h1>Apartment Syndication: Complete Guide for Investors</h1>
+<h1>Apartment Syndication and Multifamily Syndication Guide</h1>
 <p><em>Published May 24, 2026 · By EquityMD Team</em></p>
 
-<p>Apartment syndication is the most popular form of <a href="${SITE_URL}/resources/education/what-is-real-estate-syndication">real estate syndication</a>, and for good reason. Multifamily properties offer strong fundamentals — consistent rental demand, favorable financing, proven value-add strategies, and significant tax advantages. This guide covers everything passive investors need to know before investing in apartment syndications.</p>
+<p><strong>Direct answer:</strong> Apartment syndication, also called multifamily syndication, is a real estate deal where a sponsor pools money from passive investors to buy and operate an apartment community. Investors receive distributions during the hold and a share of proceeds if the property is sold or refinanced. These deals can lose money.</p>
+<p>Apartment syndication is the most popular form of <a href="${SITE_URL}/resources/education/what-is-real-estate-syndication">real estate syndication</a>. This guide covers deal structure, returns already described on EquityMD, tax topics, risks, and how to evaluate a sponsor. Compare firms in the <a href="${SITE_URL}/directory">syndicator directory</a>.</p>
 
 <h2>What is Apartment Syndication?</h2>
 <p>Apartment syndication is a real estate investment structure where a sponsor (General Partner) pools capital from multiple passive investors (Limited Partners) to acquire, improve, and manage a multifamily apartment community. The sponsor handles all operations — finding the deal, securing financing, managing renovations, overseeing property management — while investors contribute capital and receive passive returns.</p>
@@ -665,8 +667,8 @@ const STATIC_PAGES: Record<string, PageMeta> = {
     jsonLd: {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Apartment Syndication: Complete Guide for Investors",
-      "description": "Complete guide to apartment syndication investing. Learn how multifamily syndications work, typical deal structures, returns, tax advantages, and how to evaluate apartment deals.",
+      "headline": "Apartment Syndication and Multifamily Syndication Guide",
+      "description": "Apartment syndication, also called multifamily syndication, is how passive investors buy into apartment communities with a sponsor.",
       "datePublished": "2026-05-24",
       "author": { "@type": "Organization", "name": "EquityMD Team" },
       "publisher": { "@type": "Organization", "name": "EquityMD", "url": SITE_URL },
@@ -811,11 +813,11 @@ export default async function handler(request: Request, context: Context) {
           `${escapeHtml(s.company_name || "")} — ${escapeHtml(s.city || "")}, ${escapeHtml(s.state || "")} (${s.active_deals || 0} deals)`
         ).join("; ");
         meta.bodyContent = `
-<h1>Real Estate Syndicator Directory</h1>
-<p>Browse verified real estate syndicators. Compare track records, reviews, and specialties.</p>
-<h2>Featured Syndicators</h2>
+<h1>Real Estate Syndicators</h1>
+<p>EquityMD lists real estate syndicators and syndication companies. Compare stored markets, specialties, minimum investments, deal volume, and active deals. A listing is not a ranking or a promise of future results.</p>
+<h2>Listed syndicators</h2>
 <p>${list}</p>
-<p><a href="${SITE_URL}/directory">View full directory</a></p>`;
+<p><a href="${SITE_URL}/directory">View full directory</a> · <a href="${SITE_URL}/rankings">Compare syndication companies</a></p>`;
       }
     }
     return new Response(generateFullHtml(meta), {
@@ -826,8 +828,14 @@ export default async function handler(request: Request, context: Context) {
   // Blog listing
   if (pathname === "/blog") {
     const posts = await fetchSupabase("/blog_posts?is_published=eq.true&order=published_at.desc&limit=50&select=slug,title,excerpt,category,published_at,author") as any[] | null;
-    let body = `<h1>Real Estate Investing Blog — Syndication Insights & Market Analysis</h1>
-<p>Educational articles on real estate syndication, deal analysis, market trends, tax strategies, and passive investing for accredited investors. Written by experienced syndicators and investment professionals.</p>`;
+    let body = `<h1>Apartment and Multifamily Syndication Guides</h1>
+<p>Apartment syndication, also called multifamily syndication, is a deal where a sponsor raises capital from passive investors to buy and operate an apartment community.</p>
+<h2>Direct answers</h2>
+<p><strong>Returns:</strong> EquityMD’s How It Works page says typical syndications target 6-10% annual cash-on-cash returns and 15-20% IRR over a 3-7 year hold. Those are targets, not guarantees. <a href="${SITE_URL}/blog/understanding-irr-in-real-estate-syndications-a-guide-bnrj">How syndication returns are measured</a>.</p>
+<p><strong>Minimum investment:</strong> How It Works says minimums typically range from $25,000 to $100,000. Among syndicators on EquityMD that list a minimum, the most common stored amount is $50,000. <a href="${SITE_URL}/blog/how-much-is-the-syndication-minimum-investment-for-beginners">Minimum investment guide</a>.</p>
+<p><strong>Risks:</strong> Multifamily syndication risks include sponsor execution, leverage, vacancy, interest rates, illiquidity, capital calls, and loss of principal. <a href="${SITE_URL}/blog/top-syndication-red-flags-to-avoid-in-real-estate-deals-dfnh">Syndication risks and red flags</a>.</p>
+<p><strong>Exit strategies:</strong> Common multifamily exits are a sale or a refinance. <a href="${SITE_URL}/blog/common-exit-strategies-in-apartment-syndications-explained-bot4">Multifamily exit strategies</a>.</p>
+<p><a href="${SITE_URL}/resources/education/apartment-syndication-guide">Apartment syndication guide</a> · <a href="${SITE_URL}/directory">Real estate syndicators</a> · <a href="${SITE_URL}/rankings">Syndication companies</a></p>`;
     if (posts && posts.length > 0) {
       // Group by category
       const byCategory: Record<string, typeof posts> = {};
@@ -872,8 +880,8 @@ export default async function handler(request: Request, context: Context) {
 <li><a href="${SITE_URL}/resources/calculator">Returns Calculator</a></li>
 </ul>`;
     return new Response(generateFullHtml({
-      title: "Real Estate Investing Blog | Syndication Insights & Market Analysis | EquityMD",
-      description: "Educational articles on real estate syndication, deal analysis, market trends, tax strategies, and passive investing for accredited investors.",
+      title: "Apartment and Multifamily Syndication Guides | EquityMD",
+      description: "Apartment syndication and multifamily syndication guides covering returns, minimum investment, risks, and exit strategies for accredited investors.",
       canonical: `${SITE_URL}/blog`,
       bodyContent: body,
     }), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, s-maxage=3600, max-age=0" } });
@@ -964,7 +972,7 @@ export default async function handler(request: Request, context: Context) {
         "datePublished": post.published_at,
         "author": { "@type": "Person", "name": post.author || "EquityMD Team" },
         "publisher": { "@type": "Organization", "name": "EquityMD", "url": SITE_URL },
-        "mainEntityOfPage": { "@type": "WebPage", "@id": `${SITE_URL}/blog/${slug}` },
+        "mainEntityOfPage": { "@type": "WebPage", "@id": blogCanonicalUrl(slug) },
       }];
       if (faqItems.length > 0) {
         schemas.push({
@@ -981,7 +989,7 @@ export default async function handler(request: Request, context: Context) {
       return new Response(generateFullHtml({
         title,
         description: desc.substring(0, 160),
-        canonical: `${SITE_URL}/blog/${slug}`,
+        canonical: blogCanonicalUrl(slug),
         image: img,
         bodyContent: `
 <h1>${escapeHtml(post.title)}</h1>
@@ -1571,12 +1579,26 @@ ${relatedSection}
   // Rankings
   if (pathname.startsWith("/rankings")) {
     const cat = pathname.replace("/rankings", "").replace(/^\//, "").replace(/\/$/, "");
-    const title = cat ? `Best ${cat.replace(/-/g, " ")} 2026 | EquityMD` : "Best Real Estate Syndicators 2026 | EquityMD";
+    const title = cat ? `Best ${cat.replace(/-/g, " ")} 2026 | EquityMD` : "Real Estate Syndication Companies and Syndicators | EquityMD";
+    let listHtml = "";
+    if (SUPABASE_ANON_KEY) {
+      const syndicators = await fetchSupabase("/syndicators?select=company_name,slug,city,state,years_in_business,min_investment&verification_status=in.(verified,premier)&order=company_name.asc&limit=20") as any[] | null;
+      if (syndicators && syndicators.length > 0) {
+        listHtml = `<h2>Syndicators listed for comparison</h2><ul>${syndicators.map((s) => {
+          const href = `${SITE_URL}/syndicators/${escapeHtml(s.slug || "")}`;
+          const place = [s.city, s.state].filter(Boolean).join(", ");
+          return `<li><a href="${href}">${escapeHtml(s.company_name || "")}</a>${place ? ` — ${escapeHtml(place)}` : ""}</li>`;
+        }).join("")}</ul>`;
+      }
+    }
     return new Response(generateFullHtml({
       title,
-      description: `Compare top real estate syndicators. Ranked by reviews, track record, and deal volume.`,
+      description: `Compare real estate syndication companies and multifamily syndicators using stored profile details. This is a comparison list, not a guarantee of future results.`,
       canonical: `${SITE_URL}/rankings${cat ? `/${cat}` : ""}`,
-      bodyContent: `<h1>${escapeHtml(title)}</h1><p><a href="${SITE_URL}/rankings${cat ? `/${cat}` : ""}">View rankings</a></p>`,
+      bodyContent: `<h1>${cat ? escapeHtml(title.replace(" | EquityMD", "")) : "Real Estate Syndication Companies"}</h1>
+<p>Real estate syndicators are the sponsors who find, finance, and manage a deal for passive investors. Compare listed companies, then open a profile for the details that firm has stored.</p>
+${listHtml}
+<p><a href="${SITE_URL}/directory">Browse the full syndicator directory</a></p>`,
     }), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, s-maxage=3600, max-age=0" } });
   }
 

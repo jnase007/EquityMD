@@ -383,8 +383,8 @@ export function Directory() {
     return (
       <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-emerald-50">
         <SEO
-          title="Real Estate Syndicator Directory | Verified CRE Sponsors | EquityMD"
-          description="Browse real estate syndicators. Compare stored track records, markets, minimum investments, and specialties."
+          title="Real Estate Syndicators and Syndication Companies | EquityMD"
+          description="Browse real estate syndicators and multifamily syndication companies. Compare stored markets, specialties, minimum investments, and deal details."
           canonical="https://equitymd.com/directory"
         />
         <Navbar />
@@ -410,9 +410,9 @@ export function Directory() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-emerald-50 animate-fade-in pb-36 sm:pb-28">
       <SEO
-        title="Best Real Estate Syndicators 2026 | Sponsors Directory | EquityMD"
-        description="Browse real estate syndicators. Compare stored deal volume, active deals, markets, specialties, and minimum investments."
-        keywords="best real estate syndicators, top syndication sponsors 2026, syndicators, multifamily sponsors, commercial real estate syndicators directory"
+        title="Real Estate Syndicators and Syndication Companies | EquityMD"
+        description="Compare real estate syndicators and multifamily syndication companies using stored markets, specialties, minimum investments, deal volume, and active deals."
+        keywords="real estate syndicators, real estate syndication companies, multifamily syndication companies, apartment syndication companies, syndicators"
         canonical="https://equitymd.com/directory"
         breadcrumbs={[
           { name: 'Home', url: 'https://equitymd.com' },
@@ -450,8 +450,8 @@ export function Directory() {
               <Users className="w-6 h-6 text-white" />
             </div>
             <div>
-              <h1 className="text-2xl lg:text-3xl font-bold text-white">Syndicator Directory</h1>
-              <p className="text-white/80 text-sm hidden sm:block">Compare real estate investment firms using the details each profile has listed</p>
+              <h1 className="text-2xl lg:text-3xl font-bold text-white">Real Estate Syndicators</h1>
+              <p className="text-white/80 text-sm hidden sm:block">Compare syndication companies using the markets, specialties, minimum investments, and deal details each profile has listed.</p>
             </div>
           </div>
 
