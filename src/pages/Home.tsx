@@ -18,6 +18,7 @@ import { useAuthStore } from '../lib/store';
 import { useTheme } from '../contexts/ThemeContext';
 import { useScrollFix } from '../hooks/useScrollFix';
 import type { Deal } from '../types/database';
+import { dealCardStatus } from '../lib/dealStatus';
 
 // FAQ data for SEO - targeting high-value search queries
 const homeFaqs = [
@@ -375,6 +376,7 @@ export function Home() {
                         detailed
                         isAuthenticated={!!user}
                         onAuthRequired={() => setShowAuthModal(true)}
+                        status={dealCardStatus(deal)}
                       />
                     </div>
                   ))

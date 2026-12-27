@@ -2,6 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { MapPin, TrendingUp, DollarSign, Building, ArrowRight } from 'lucide-react';
 import { supabase } from '../lib/supabase';
+import { isDealOpenForInvestment } from '../lib/dealStatus';
+import { formatMinimumShort } from '../lib/formatMoney';
 
 interface SimilarDeal {
   id: string;
@@ -12,6 +14,8 @@ interface SimilarDeal {
   target_irr: number;
   minimum_investment: number;
   cover_image_url: string | null;
+  status?: string;
+  closing_date?: string | null;
   syndicator?: {
     company_name: string;
   };
@@ -38,37 +42,37 @@ export function SimilarDeals({ currentDealId, propertyType, location }: SimilarD
         .from('deals')
         .select(`
           id, title, slug, location, property_type, target_irr, 
-          minimum_investment, cover_image_url,
+          minimum_investment, cover_image_url, status, closing_date,
           syndicator:syndicator_id(company_name)
         `)
         .eq('status', 'active')
         .eq('property_type', propertyType)
         .neq('id', currentDealId)
-        .limit(3);
+        .limit(12);
 
       // Extract location parts (city, state) for matching
       const locationParts = location.split(',').map(p => p.trim());
       const state = locationParts[locationParts.length - 1];
 
       // If we don't have enough same-type deals, get deals from same location
-      let combinedDeals = sameTypeDeals || [];
+      let combinedDeals = (sameTypeDeals || []).filter((deal) => isDealOpenForInvestment(deal));
       
       if (combinedDeals.length < 3) {
         const { data: sameLocationDeals } = await supabase
           .from('deals')
           .select(`
             id, title, slug, location, property_type, target_irr, 
-            minimum_investment, cover_image_url,
+            minimum_investment, cover_image_url, status, closing_date,
             syndicator:syndicator_id(company_name)
           `)
           .eq('status', 'active')
           .ilike('location', `%${state}%`)
           .neq('id', currentDealId)
           .neq('property_type', propertyType)
-          .limit(3 - combinedDeals.length);
+          .limit(12);
 
         if (sameLocationDeals) {
-          combinedDeals = [...combinedDeals, ...sameLocationDeals];
+          combinedDeals = [...combinedDeals, ...sameLocationDeals.filter((deal) => isDealOpenForInvestment(deal))];
         }
       }
 
@@ -79,20 +83,20 @@ export function SimilarDeals({ currentDealId, propertyType, location }: SimilarD
           .from('deals')
           .select(`
             id, title, slug, location, property_type, target_irr, 
-            minimum_investment, cover_image_url,
+            minimum_investment, cover_image_url, status, closing_date,
             syndicator:syndicator_id(company_name)
           `)
           .eq('status', 'active')
           .neq('id', currentDealId)
           .not('id', 'in', `(${existingIds.join(',')})`)
-          .limit(3 - combinedDeals.length);
+          .limit(12);
 
         if (otherDeals) {
-          combinedDeals = [...combinedDeals, ...otherDeals];
+          combinedDeals = [...combinedDeals, ...otherDeals.filter((deal) => isDealOpenForInvestment(deal))];
         }
       }
 
-      setDeals(combinedDeals.slice(0, 3));
+      setDeals(combinedDeals.filter((deal) => isDealOpenForInvestment(deal)).slice(0, 3));
     } catch (error) {
       console.error('Error fetching similar deals:', error);
     } finally {
@@ -133,7 +137,7 @@ export function SimilarDeals({ currentDealId, propertyType, location }: SimilarD
             <h3 className="text-lg font-bold text-white">Similar Opportunities</h3>
           </div>
           <Link 
-            to="/deals" 
+            to="/find" 
             className="text-white/80 hover:text-white text-sm font-medium flex items-center gap-1 transition"
           >
             View all <ArrowRight className="h-4 w-4" />
@@ -182,10 +186,7 @@ export function SimilarDeals({ currentDealId, propertyType, location }: SimilarD
                   </div>
                   <div className="flex items-center text-gray-600">
                     <DollarSign className="h-3 w-3" />
-                    {deal.minimum_investment >= 1000 
-                      ? `${(deal.minimum_investment / 1000).toFixed(0)}K min`
-                      : `${deal.minimum_investment} min`
-                    }
+                    {formatMinimumShort(deal.minimum_investment)}
                   </div>
                 </div>
 

@@ -12,6 +12,7 @@ import { AuthModal } from '../components/AuthModal';
 import { LoadingSkeleton } from '../components/LoadingSkeleton';
 import { VerificationBadge, VerificationStatus } from '../components/VerificationBadge';
 import type { Deal } from '../types/database';
+import { dealCardStatus, isDealOpenForInvestment } from '../lib/dealStatus';
 
 // FAQ data for deals/browse page - targeting deal-related searches
 const dealsFaqs = [
@@ -181,7 +182,8 @@ export function Browse() {
     const matchesType = selectedType === 'All' || deal.property_type === selectedType;
     const matchesStatus = selectedStatus === 'All'
       || (selectedStatus === 'Funded' && deal.status?.toLowerCase() === 'closed')
-      || deal.status?.toLowerCase() === selectedStatus.toLowerCase();
+      || (selectedStatus === 'Active' && isDealOpenForInvestment(deal))
+      || (selectedStatus !== 'Active' && selectedStatus !== 'Funded' && deal.status?.toLowerCase() === selectedStatus.toLowerCase());
     
     return matchesSearch && matchesType && matchesStatus;
   }).sort((a, b) => {
@@ -279,7 +281,7 @@ export function Browse() {
           <div className="flex flex-wrap gap-3 mt-4 mb-5">
             <div className="bg-white/20 backdrop-blur rounded-xl px-4 py-2">
               <span className="text-white/70 text-sm">Active Deals</span>
-              <p className="text-white font-bold text-xl">{deals.length}</p>
+              <p className="text-white font-bold text-xl">{deals.filter((deal) => isDealOpenForInvestment(deal)).length}</p>
             </div>
             <div className="bg-white/20 backdrop-blur rounded-xl px-4 py-2">
               <span className="text-white/70 text-sm">Avg. Target IRR</span>
@@ -433,7 +435,7 @@ export function Browse() {
                         isAuthenticated={!!user}
                         onAuthRequired={() => setShowAuthModal(true)}
                         verificationStatus={syndicatorVerificationStatus[deal.syndicator_id] || 'unverified'}
-                        status={deal.status}
+                        status={dealCardStatus(deal)}
                       />
                     </div>
                   </div>
@@ -458,7 +460,7 @@ export function Browse() {
                     isAuthenticated={!!user}
                     onAuthRequired={() => setShowAuthModal(true)}
                     verificationStatus={syndicatorVerificationStatus[deal.syndicator_id] || 'unverified'}
-                    status={deal.status}
+                    status={dealCardStatus(deal)}
                   />
                 ))}
               </div>
@@ -496,7 +498,7 @@ export function Browse() {
                       isAuthenticated={!!user}
                       onAuthRequired={() => setShowAuthModal(true)}
                       verificationStatus={syndicatorVerificationStatus[deal.syndicator_id] || 'unverified'}
-                      status={deal.status}
+                      status={dealCardStatus(deal)}
                     />
                   </div>
                 ))}
@@ -520,7 +522,7 @@ export function Browse() {
                     isAuthenticated={!!user}
                     onAuthRequired={() => setShowAuthModal(true)}
                     verificationStatus={syndicatorVerificationStatus[deal.syndicator_id] || 'unverified'}
-                    status={deal.status}
+                    status={dealCardStatus(deal)}
                   />
                 ))}
               </div>

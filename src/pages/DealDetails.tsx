@@ -49,6 +49,9 @@ import { SimilarDeals } from "../components/SimilarDeals";
 import { DealComparisonTool, useComparisonTool } from "../components/DealComparisonTool";
 import { ContentGate } from "../components/ContentGate";
 import { Scale } from "lucide-react";
+import { SyndicatorInquiryModal } from "../components/SyndicatorInquiryModal";
+import { isClosingDatePassed, isDealOpenForInvestment } from "../lib/dealStatus";
+import { formatMinimumShort } from "../lib/formatMoney";
 
 interface DealMedia {
   id: string;
@@ -85,7 +88,9 @@ export function DealDetails() {
   const [loading, setLoading] = useState(true);
   const [showMessageModal, setShowMessageModal] = useState(false);
   const [showInvestModal, setShowInvestModal] = useState(false);
+  const [showInquiryModal, setShowInquiryModal] = useState(false);
   const [showAuthModal, setShowAuthModal] = useState(false);
+  const [pendingAction, setPendingAction] = useState<"invest" | "contact" | null>(null);
   const [isAccredited, setIsAccredited] = useState(false);
   const [investmentRequests, setInvestmentRequests] = useState({
     count: 0,
@@ -93,7 +98,6 @@ export function DealDetails() {
   });
   const [showStickyInvest, setShowStickyInvest] = useState(false);
   const { isOpen: isComparisonOpen, openComparison, closeComparison } = useComparisonTool();
-  const [syndicatorHasEmail, setSyndicatorHasEmail] = useState<boolean | null>(null);
 
   // Show sticky invest button after scrolling past hero
   useEffect(() => {
@@ -134,39 +138,6 @@ export function DealDetails() {
   useEffect(() => {
     fetchDealDetails();
   }, [slug]);
-
-  // Check if syndicator has an email address
-  async function checkSyndicatorEmail(syndicator: DealWithSyndicator['syndicator']) {
-    if (!syndicator) {
-      setSyndicatorHasEmail(false);
-      return;
-    }
-
-    // If syndicator has contact_email, they have an email
-    if (syndicator.contact_email) {
-      setSyndicatorHasEmail(true);
-      return;
-    }
-
-    // If claimed, check profiles table for email
-    if (syndicator.claimed_by) {
-      try {
-        const { data: profile } = await supabase
-          .from('profiles')
-          .select('email')
-          .eq('id', syndicator.claimed_by)
-          .maybeSingle();
-        
-        setSyndicatorHasEmail(!!profile?.email);
-      } catch (error) {
-        console.error('Error checking syndicator email:', error);
-        setSyndicatorHasEmail(false);
-      }
-    } else {
-      // Not claimed and no contact_email
-      setSyndicatorHasEmail(false);
-    }
-  }
 
   async function fetchInvestmentRequestCount(dealId: string) {
     try {
@@ -270,11 +241,6 @@ export function DealDetails() {
 
       setDeal(dealData);
 
-      // Check if syndicator has email
-      if (dealData.syndicator) {
-        checkSyndicatorEmail(dealData.syndicator);
-      }
-
       // Track view (fire and forget - don't block the page load)
       trackDealView(dealData.id);
 
@@ -316,18 +282,53 @@ export function DealDetails() {
     }
   }
 
+  const canMessageSyndicator = Boolean(deal?.syndicator?.claimed_by);
+  const investmentOpen = deal ? isDealOpenForInvestment(deal) : false;
+  const investmentEnded = Boolean(deal && (deal.status === "closed" || isClosingDatePassed(deal.closing_date)));
+
+  const openContactFlow = () => {
+    if (canMessageSyndicator) {
+      if (!user) {
+        setPendingAction("contact");
+        setShowAuthModal(true);
+        return;
+      }
+      setShowMessageModal(true);
+      return;
+    }
+    setShowInquiryModal(true);
+  };
+
   const handleAction = (action: "invest" | "contact") => {
-    if (!user) {
-      setShowAuthModal(true);
+    if (action === "invest") {
+      if (!investmentOpen) return;
+      if (!user) {
+        setPendingAction("invest");
+        setShowAuthModal(true);
+        return;
+      }
+      setShowInvestModal(true);
       return;
     }
 
-    if (action === "invest") {
-      setShowInvestModal(true);
-    } else {
-      setShowMessageModal(true);
-    }
+    openContactFlow();
   };
+
+  useEffect(() => {
+    if (!user || !pendingAction || !deal) return;
+    if (pendingAction === "invest" && isDealOpenForInvestment(deal)) {
+      setShowInvestModal(true);
+    }
+    if (pendingAction === "contact") {
+      if (deal.syndicator?.claimed_by) {
+        setShowMessageModal(true);
+      } else {
+        setShowInquiryModal(true);
+      }
+    }
+    setPendingAction(null);
+    setShowAuthModal(false);
+  }, [user, pendingAction, deal]);
 
   if (loading) {
     return (
@@ -753,21 +754,23 @@ export function DealDetails() {
                       Edit Deal
                     </Link>
                   </div>
-                ) : deal.status === 'closed' ? (
+                ) : deal.status === 'closed' || investmentEnded ? (
                   <>
-                    <div className="w-full bg-green-50 border-2 border-green-500 rounded-lg p-4 text-center">
-                      <div className="flex items-center justify-center gap-2 text-green-700 font-bold mb-1">
+                    <div className={`w-full rounded-lg p-4 text-center ${deal.status === 'closed' ? 'bg-green-50 border-2 border-green-500' : 'bg-red-50 border-2 border-red-200'}`}>
+                      <div className={`flex items-center justify-center gap-2 font-bold mb-1 ${deal.status === 'closed' ? 'text-green-700' : 'text-red-800'}`}>
                         <CheckCircle className="h-5 w-5" />
-                        Fully Funded
+                        {deal.status === 'closed' ? 'Fully Funded' : 'Investment Period Ended'}
                       </div>
-                      <div className="text-sm text-green-600">This offering has closed. Contact the syndicator about future opportunities.</div>
+                      <div className={`text-sm ${deal.status === 'closed' ? 'text-green-600' : 'text-red-600'}`}>
+                        {deal.status === 'closed'
+                          ? 'This offering has closed. Contact the syndicator about future opportunities.'
+                          : 'This deal is no longer accepting new investments.'}
+                      </div>
                     </div>
 
                     <button
                       onClick={() => handleAction("contact")}
-                      disabled={syndicatorHasEmail === false}
-                      className="w-full bg-white text-blue-600 border-2 border-blue-600 py-3 rounded-lg hover:bg-blue-50 transition flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-white"
-                      title={syndicatorHasEmail === false ? "This syndicator has not provided a contact email" : ""}
+                      className="w-full bg-white text-blue-600 border-2 border-blue-600 py-3 rounded-lg hover:bg-blue-50 transition flex items-center justify-center"
                     >
                       <MessageCircle className="h-5 w-5 mr-2" />
                       Contact Syndicator
@@ -785,9 +788,7 @@ export function DealDetails() {
 
                     <button
                       onClick={() => handleAction("contact")}
-                      disabled={syndicatorHasEmail === false}
-                      className="w-full bg-white text-blue-600 border-2 border-blue-600 py-3 rounded-lg hover:bg-blue-50 transition flex items-center justify-center disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:bg-white"
-                      title={syndicatorHasEmail === false ? "This syndicator has not provided a contact email" : ""}
+                      className="w-full bg-white text-blue-600 border-2 border-blue-600 py-3 rounded-lg hover:bg-blue-50 transition flex items-center justify-center"
                     >
                       <MessageCircle className="h-5 w-5 mr-2" />
                       Contact Syndicator
@@ -906,10 +907,21 @@ export function DealDetails() {
         />
       )}
 
+      {showInquiryModal && deal && (
+        <SyndicatorInquiryModal
+          syndicatorName={deal.syndicator?.company_name || "Syndicator"}
+          dealId={deal.id}
+          dealTitle={deal.title}
+          dealSlug={deal.slug}
+          onClose={() => setShowInquiryModal(false)}
+        />
+      )}
+
       {showAuthModal && (
         <AuthModal
           onClose={() => setShowAuthModal(false)}
           defaultType="investor"
+          redirectPath={deal ? `/deals/${deal.slug}` : undefined}
         />
       )}
 
@@ -921,7 +933,7 @@ export function DealDetails() {
       />
 
       {/* Sticky Invest CTA - appears after scrolling past hero */}
-      {user?.id !== deal.syndicator?.claimed_by && showStickyInvest && (
+      {user?.id !== deal.syndicator?.claimed_by && showStickyInvest && investmentOpen && (
         <div 
           className={`fixed bottom-6 right-6 z-50 transition-all duration-300 ${
             showStickyInvest ? 'translate-y-0 opacity-100' : 'translate-y-20 opacity-0'
@@ -936,7 +948,7 @@ export function DealDetails() {
               <Wallet className="h-5 w-5" />
               <span>Invest Now</span>
               <span className="text-blue-200 text-sm ml-1">
-                ${(deal.minimum_investment / 1000).toFixed(0)}K min
+                {formatMinimumShort(deal.minimum_investment)}
               </span>
             </button>
           </div>
@@ -967,7 +979,7 @@ export function DealDetails() {
       )}
 
       {/* Add padding at bottom on mobile to account for sticky CTA */}
-      {showStickyInvest && <div className="h-28 lg:hidden" />}
+      {showStickyInvest && investmentOpen && <div className="h-28 lg:hidden" />}
 
       <RelatedLinks
         title="Explore More Opportunities"

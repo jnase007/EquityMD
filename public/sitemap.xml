@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://equitymd.com/</loc>
     <lastmod>2026-12-26</lastmod>
@@ -149,12 +148,6 @@
     <loc>https://equitymd.com/new-pricing</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/success-stories</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1668,12 +1661,6 @@
     <lastmod>2026-07-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/zeus-equity-group</loc>
-    <lastmod>2026-07-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://equitymd.com/syndicators/brandastic-inc-v-2</loc>
@@ -3368,12 +3355,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/starwood-capital-group</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/starboard-realty-advisors</loc>
     <lastmod>2026-06-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -3398,12 +3379,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/prologis</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/hunt-capital-partners</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -3422,12 +3397,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://equitymd.com/syndicators/cardone-capital</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://equitymd.com/syndicators/crow-holdings</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -3435,12 +3404,6 @@
   </url>
   <url>
     <loc>https://equitymd.com/syndicators/nuveen-real-estate</loc>
-    <lastmod>2026-03-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://equitymd.com/syndicators/dlp-capital</loc>
     <lastmod>2026-03-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
