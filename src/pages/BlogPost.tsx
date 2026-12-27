@@ -8,6 +8,8 @@ import { Calendar, User, ArrowLeft, Tag, Loader2, Clock, ExternalLink, BookOpen,
 import { supabase } from '../lib/supabase';
 import { blogCanonicalUrl } from '../lib/blog-canonicals';
 import { useTheme } from '../contexts/ThemeContext';
+import { AuthModal } from '../components/AuthModal';
+import { useAuthStore } from '../lib/store';
 
 interface FAQItem {
   question: string;
@@ -674,6 +676,8 @@ export function BlogPost() {
   const [readingProgress, setReadingProgress] = useState(0);
   const [copied, setCopied] = useState(false);
   const [relatedPosts, setRelatedPosts] = useState<{slug: string; title: string; category: string}[]>([]);
+  const [showAuthModal, setShowAuthModal] = useState(false);
+  const { user } = useAuthStore();
   const { theme } = useTheme();
   const isDarkTheme = theme === 'dim' || theme === 'dark';
 
@@ -1205,13 +1209,16 @@ export function BlogPost() {
 
               {/* CTA Buttons */}
               <div className="flex flex-col sm:flex-row justify-center gap-4">
-                <Link
-                  to="/signup"
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (!user) setShowAuthModal(true);
+                  }}
                   className="inline-flex items-center justify-center gap-2 bg-white text-blue-900 px-8 py-4 rounded-xl hover:bg-blue-50 transition font-bold text-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
                 >
                   Create Free Account
                   <ArrowLeft className="h-5 w-5 rotate-180" />
-                </Link>
+                </button>
                 <Link
                   to="/find"
                   className="inline-flex items-center justify-center gap-2 bg-white/10 backdrop-blur-sm text-white border border-white/20 px-8 py-4 rounded-xl hover:bg-white/20 transition font-medium text-lg"
@@ -1282,6 +1289,15 @@ export function BlogPost() {
         ]}
         columns={4}
       />
+
+      {showAuthModal && (
+        <AuthModal
+          onClose={() => setShowAuthModal(false)}
+          defaultView="sign_up"
+          defaultType="investor"
+          redirectPath={slug ? `/blog/${slug}` : '/blog'}
+        />
+      )}
 
       <Footer />
     </div>

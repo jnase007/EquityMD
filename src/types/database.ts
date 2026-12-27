@@ -117,6 +117,7 @@ export interface Deal {
   status: "draft" | "active" | "closed" | "archived";
   featured: boolean;
   highlighted: boolean;
+  closing_date?: string | null;
   cover_image_url: string | null;
   media_urls?: string[];
   created_at: string;

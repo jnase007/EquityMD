@@ -1,0 +1,31 @@
+# EquityMD
+
+> EquityMD is a commercial real estate syndication marketplace. Syndicators list deals and accredited investors browse opportunities, compare sponsors, and contact syndicators.
+
+## Main pages
+
+- [Home](https://equitymd.com/): Marketplace overview for accredited investors and syndicators
+- [Find deals](https://equitymd.com/find): Browse current syndication opportunities
+- [Syndicator directory](https://equitymd.com/directory): Compare syndicators by market, specialty, and track record
+- [Blog](https://equitymd.com/blog): Guides on real estate syndication investing
+- [How it works](https://equitymd.com/how-it-works): How syndication investing works on EquityMD
+- [About](https://equitymd.com/about): Company background
+- [Contact](https://equitymd.com/contact): Send an inquiry to the EquityMD team
+- [Pricing](https://equitymd.com/pricing): Syndicator listing plans
+- [Rankings](https://equitymd.com/rankings): Syndicator comparison pages
+- [Success stories](https://equitymd.com/success-stories): Investor outcomes
+- [Market map](https://equitymd.com/market-map): Geographic view of listed opportunities
+- [Compare syndicators](https://equitymd.com/compare): Side-by-side syndicator comparison
+
+## Resources
+
+- [Glossary](https://equitymd.com/resources/glossary)
+- [Due diligence](https://equitymd.com/resources/due-diligence)
+- [Education](https://equitymd.com/resources/education)
+- [Investment calculator](https://equitymd.com/resources/calculator)
+- [Market reports](https://equitymd.com/resources/market-reports)
+
+## Optional
+
+- [Sitemap](https://equitymd.com/sitemap.xml)
+- [Robots](https://equitymd.com/robots.txt)

@@ -45,6 +45,7 @@ interface DealCardProps {
 
 export function DealCard({ slug, image, title, location, metrics, className = '', detailed = false, isAuthenticated = false, onAuthRequired, verificationStatus, status = 'active' }: DealCardProps) {
   const isFunded = status === 'closed';
+  const isEnded = status === 'ended';
   const handleClick = (e: React.MouseEvent) => {
     if (!isAuthenticated && onAuthRequired) {
       e.preventDefault();
@@ -71,6 +72,10 @@ export function DealCard({ slug, image, title, location, metrics, className = ''
             <div className="absolute top-3 left-3 flex items-center gap-1.5 bg-green-600/95 text-white px-2.5 py-1 rounded-full text-xs font-bold uppercase tracking-wide shadow-sm backdrop-blur">
               <CheckCircle className="w-3 h-3" />
               Funded
+            </div>
+          ) : isEnded ? (
+            <div className="absolute top-3 left-3 flex items-center gap-1.5 bg-red-600/95 text-white px-2.5 py-1 rounded-full text-xs font-bold uppercase tracking-wide shadow-sm backdrop-blur">
+              Ended
             </div>
           ) : (
             <div className="absolute top-3 left-3 flex items-center gap-1.5 bg-emerald-500/95 text-white px-2.5 py-1 rounded-full text-xs font-semibold shadow-sm backdrop-blur">
@@ -152,6 +157,7 @@ interface DealListItemProps {
 
 export function DealListItem({ slug, image, title, location, description, metrics, isAuthenticated = false, onAuthRequired, verificationStatus, status = 'active' }: DealListItemProps) {
   const isFunded = status === 'closed';
+  const isEnded = status === 'ended';
   const handleClick = (e: React.MouseEvent) => {
     if (!isAuthenticated && onAuthRequired) {
       e.preventDefault();
@@ -175,6 +181,11 @@ export function DealListItem({ slug, image, title, location, description, metric
               <div className="absolute top-2 left-2 flex items-center gap-1 bg-green-600/95 text-white px-2 py-1 rounded-full text-xs font-bold uppercase tracking-wide shadow-sm">
                 <CheckCircle className="h-3 w-3" />
                 Funded
+              </div>
+            )}
+            {isEnded && (
+              <div className="absolute top-2 left-2 flex items-center gap-1 bg-red-600/95 text-white px-2 py-1 rounded-full text-xs font-bold uppercase tracking-wide shadow-sm">
+                Ended
               </div>
             )}
             {!isAuthenticated && (

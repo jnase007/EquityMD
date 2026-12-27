@@ -32,6 +32,7 @@ import { Navbar } from "../components/Navbar";
 import { DealCard } from "../components/Cards";
 import { SEO, SyndicatorSchema, Breadcrumbs } from "../components/SEO";
 import { MessageModal } from "../components/MessageModal";
+import { SyndicatorInquiryModal } from "../components/SyndicatorInquiryModal";
 import { VideoEmbed } from "../components/VideoEmbed";
 import { AuthModal } from "../components/AuthModal";
 import { ClaimSyndicatorModal } from "../components/ClaimSyndicatorModal";
@@ -40,6 +41,7 @@ import { useAuthStore } from "../lib/store";
 import { supabase } from "../lib/supabase";
 import { Footer } from "../components/Footer";
 import { RelatedLinks } from "../components/RelatedLinks";
+import { dealCardStatus, isDealOpenForInvestment } from "../lib/dealStatus";
 import {
   getSyndicatorDescription,
   getSyndicatorLocation,
@@ -84,10 +86,11 @@ export function SyndicatorProfile() {
   const [userReview, setUserReview] = useState({ rating: 0, review_text: "" });
   const [showReviewForm, setShowReviewForm] = useState(false);
   const [showMessageModal, setShowMessageModal] = useState(false);
+  const [showInquiryModal, setShowInquiryModal] = useState(false);
   const [showAuthModal, setShowAuthModal] = useState(false);
   const [showClaimModal, setShowClaimModal] = useState(false);
+  const [pendingContact, setPendingContact] = useState(false);
   const [loading, setLoading] = useState(true);
-  const [syndicatorHasEmail, setSyndicatorHasEmail] = useState<boolean | null>(null);
   const [projectStats, setProjectStats] = useState<ProjectStats>({
     totalDeals: 0,
     activeDeals: 0,
@@ -107,38 +110,16 @@ export function SyndicatorProfile() {
     window.scrollTo(0, 0);
   }, [slug]);
 
-  // Check if syndicator has an email address
-  async function checkSyndicatorEmail(syndicatorData: any) {
-    if (!syndicatorData) {
-      setSyndicatorHasEmail(false);
-      return;
-    }
-
-    // If syndicator has contact_email, they have an email
-    if (syndicatorData.contact_email) {
-      setSyndicatorHasEmail(true);
-      return;
-    }
-
-    // If claimed, check profiles table for email
-    if (syndicatorData.claimed_by) {
-      try {
-        const { data: profile } = await supabase
-          .from('profiles')
-          .select('email')
-          .eq('id', syndicatorData.claimed_by)
-          .maybeSingle();
-        
-        setSyndicatorHasEmail(!!profile?.email);
-      } catch (error) {
-        console.error('Error checking syndicator email:', error);
-        setSyndicatorHasEmail(false);
-      }
+  useEffect(() => {
+    if (!user || !pendingContact || !syndicator) return;
+    if (syndicator.claimed_by) {
+      setShowMessageModal(true);
     } else {
-      // Not claimed and no contact_email
-      setSyndicatorHasEmail(false);
+      setShowInquiryModal(true);
     }
-  }
+    setPendingContact(false);
+    setShowAuthModal(false);
+  }, [user, pendingContact, syndicator]);
 
   async function fetchSyndicatorData() {
     try {
@@ -174,9 +155,6 @@ export function SyndicatorProfile() {
       }
       setSyndicator(syndicatorData);
 
-      // Check if syndicator has email
-      checkSyndicatorEmail(syndicatorData);
-
       const { data: dealsData, error: dealsError } = await supabase
         .from("deals")
         .select("*")
@@ -188,10 +166,10 @@ export function SyndicatorProfile() {
       }
 
       const activeDealsData =
-        dealsData?.filter((d) => d.status === "active") || [];
+        dealsData?.filter((d) => isDealOpenForInvestment(d)) || [];
       const pastDealsData =
         dealsData?.filter(
-          (d) => d.status === "closed" || d.status === "archived"
+          (d) => d.status === "closed" || d.status === "archived" || (d.status === "active" && !isDealOpenForInvestment(d))
         ) || [];
 
       setActiveDeals(activeDealsData);
@@ -409,23 +387,20 @@ export function SyndicatorProfile() {
               <div className="flex flex-wrap gap-3">
                 <button
                   onClick={() => {
-                    if (!user) {
-                      setShowAuthModal(true);
-                    } else if (syndicator.claimed_by && syndicatorHasEmail !== false) {
+                    if (syndicator.claimed_by) {
+                      if (!user) {
+                        setPendingContact(true);
+                        setShowAuthModal(true);
+                        return;
+                      }
                       setShowMessageModal(true);
+                      return;
                     }
+                    setShowInquiryModal(true);
                   }}
-                  disabled={(user && !syndicator.claimed_by) || syndicatorHasEmail === false}
-                  className="flex items-center px-5 py-2.5 bg-white text-blue-700 font-semibold rounded-xl hover:bg-blue-50 transition shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
-                  title={
-                    user && !syndicator.claimed_by 
-                      ? "This syndicator profile hasn't been claimed yet" 
-                      : syndicatorHasEmail === false
-                      ? "This syndicator has not provided a contact email"
-                      : ""
-                  }
+                  className="flex items-center px-5 py-2.5 bg-white text-blue-700 font-semibold rounded-xl hover:bg-blue-50 transition shadow-lg"
                 >
-                  {!user ? (
+                  {!user && syndicator.claimed_by ? (
                     <>
                       <Lock className="h-5 w-5 mr-2" />
                       Login to Contact
@@ -1106,10 +1081,19 @@ export function SyndicatorProfile() {
         />
       )}
 
+      {showInquiryModal && syndicator && (
+        <SyndicatorInquiryModal
+          syndicatorName={syndicator.company_name}
+          syndicatorSlug={syndicator.slug}
+          onClose={() => setShowInquiryModal(false)}
+        />
+      )}
+
       {showAuthModal && (
         <AuthModal
           onClose={() => setShowAuthModal(false)}
           defaultType="investor"
+          redirectPath={syndicator?.slug ? `/syndicators/${syndicator.slug}` : undefined}
         />
       )}
 

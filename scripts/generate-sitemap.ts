@@ -87,8 +87,16 @@ async function generateSitemap() {
     { path: '/resources/education/real-estate-crowdfunding-vs-syndication', priority: 0.7, changefreq: 'monthly' as const },
     { path: '/success-stories', priority: 0.7, changefreq: 'weekly' as const },
     { path: '/new-pricing', priority: 0.7, changefreq: 'monthly' as const },
-    { path: '/success-stories', priority: 0.7, changefreq: 'weekly' as const },
   ];
+
+  const redirectedSyndicatorSlugs = new Set([
+    'react',
+    'kjh',
+    'vdevd',
+    'prologis',
+    'dlp-capital',
+    'cardone-capital',
+  ]);
 
   staticPages.forEach(page => {
     urls.push({
@@ -132,17 +140,20 @@ async function generateSitemap() {
   if (syncError) {
     console.error('Error fetching syndicators:', syncError);
   } else if (syndicators) {
+    const seenSyndicatorSlugs = new Set<string>();
     syndicators.forEach(syndicator => {
-      if (syndicator.slug) {
-        // Verified/premier get higher priority
-        const isVerified = ['verified', 'premier'].includes(syndicator.verification_status);
-        urls.push({
-          loc: `${SITE_URL}/syndicators/${syndicator.slug}`,
-          lastmod: formatDate(syndicator.updated_at || syndicator.created_at),
-          changefreq: 'weekly',
-          priority: isVerified ? 0.7 : 0.5,
-        });
+      if (!syndicator.slug || redirectedSyndicatorSlugs.has(syndicator.slug) || seenSyndicatorSlugs.has(syndicator.slug)) {
+        return;
       }
+      seenSyndicatorSlugs.add(syndicator.slug);
+      // Verified/premier get higher priority
+      const isVerified = ['verified', 'premier'].includes(syndicator.verification_status);
+      urls.push({
+        loc: `${SITE_URL}/syndicators/${syndicator.slug}`,
+        lastmod: formatDate(syndicator.updated_at || syndicator.created_at),
+        changefreq: 'weekly',
+        priority: isVerified ? 0.7 : 0.5,
+      });
     });
     console.log(`✅ Added ${syndicators.length} syndicator profiles`);
   }
@@ -243,14 +254,22 @@ async function generateSitemap() {
   });
   console.log(`✅ Added ${legalPages.length} legal pages`);
 
+  const uniqueUrls: SitemapUrl[] = [];
+  const seenLocs = new Set<string>();
+  for (const url of urls) {
+    if (seenLocs.has(url.loc)) continue;
+    seenLocs.add(url.loc);
+    uniqueUrls.push(url);
+  }
+
   // Generate XML
-  const sitemapXml = generateSitemapXml(urls);
+  const sitemapXml = generateSitemapXml(uniqueUrls);
   
   // Write to public folder
   const outputPath = path.join(process.cwd(), 'public', 'sitemap.xml');
   fs.writeFileSync(outputPath, sitemapXml, 'utf-8');
   
-  console.log(`\n✅ Sitemap generated with ${urls.length} URLs`);
+  console.log(`\n✅ Sitemap generated with ${uniqueUrls.length} URLs`);
   console.log(`📁 Saved to: ${outputPath}`);
   console.log(`\n🔗 Submit to Google Search Console: ${SITE_URL}/sitemap.xml`);
 }

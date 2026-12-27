@@ -94,6 +94,47 @@ async function fetchSupabase(query: string) {
   return res.ok ? res.json() : null;
 }
 
+async function fetchSupabaseAll(query: string) {
+  const pageSize = 1000;
+  const rows: any[] = [];
+  let offset = 0;
+  while (true) {
+    const separator = query.includes("?") ? "&" : "?";
+    const page = await fetchSupabase(`${query}${separator}limit=${pageSize}&offset=${offset}`);
+    if (!Array.isArray(page) || page.length === 0) break;
+    rows.push(...page);
+    if (page.length < pageSize) break;
+    offset += pageSize;
+  }
+  return rows;
+}
+
+function formatCrawlerLocation(city?: string | null, state?: string | null): string {
+  const cleanCity = (city || "").trim();
+  const cleanState = (state || "").trim();
+  if (cleanCity && cleanState) return `${cleanCity}, ${cleanState}`;
+  return cleanCity || cleanState;
+}
+
+function collapseSyndicatorListings(records: any[]): any[] {
+  const bestByKey = new Map<string, any>();
+  for (const record of records) {
+    const slug = String(record.slug || "").trim().toLowerCase();
+    const name = String(record.company_name || "").trim().toLowerCase();
+    const key = slug ? `slug:${slug}` : `name:${name}`;
+    if (!key || key === "slug:" || key === "name:") continue;
+    const current = bestByKey.get(key);
+    if (!current) {
+      bestByKey.set(key, record);
+      continue;
+    }
+    const currentScore = Number(Boolean(current.city)) + Number(Boolean(current.state)) + Number(Boolean(current.claimed_by));
+    const nextScore = Number(Boolean(record.city)) + Number(Boolean(record.state)) + Number(Boolean(record.claimed_by));
+    if (nextScore > currentScore) bestByKey.set(key, record);
+  }
+  return Array.from(bestByKey.values());
+}
+
 interface PageMeta {
   title: string;
   description: string;
@@ -807,16 +848,23 @@ export default async function handler(request: Request, context: Context) {
   if (staticMeta) {
     let meta = { ...staticMeta };
     if (pathname === "/directory" && SUPABASE_ANON_KEY) {
-      const syndicators = await fetchSupabase("/syndicators?select=company_name,city,state,active_deals&verification_status=in.(verified,premier)&limit=30") as any[] | null;
-      if (syndicators && syndicators.length > 0) {
-        const list = syndicators.slice(0, 30).map((s) =>
-          `${escapeHtml(s.company_name || "")} — ${escapeHtml(s.city || "")}, ${escapeHtml(s.state || "")} (${s.active_deals || 0} deals)`
-        ).join("; ");
+      const syndicators = collapseSyndicatorListings(
+        await fetchSupabaseAll("/syndicators?select=company_name,slug,city,state,active_deals,claimed_by&order=company_name.asc")
+      );
+      if (syndicators.length > 0) {
+        const list = syndicators.map((s) => {
+          const location = formatCrawlerLocation(s.city, s.state);
+          const label = `${escapeHtml(s.company_name || "Syndicator")}${location ? ` — ${escapeHtml(location)}` : ""}`;
+          const href = s.slug ? `${SITE_URL}/syndicators/${escapeHtml(s.slug)}` : `${SITE_URL}/directory`;
+          return `<li><a href="${href}">${label}</a></li>`;
+        }).join("\n");
         meta.bodyContent = `
 <h1>Real Estate Syndicators</h1>
 <p>EquityMD lists real estate syndicators and syndication companies. Compare stored markets, specialties, minimum investments, deal volume, and active deals. A listing is not a ranking or a promise of future results.</p>
 <h2>Listed syndicators</h2>
-<p>${list}</p>
+<ul>
+${list}
+</ul>
 <p><a href="${SITE_URL}/directory">View full directory</a> · <a href="${SITE_URL}/rankings">Compare syndication companies</a></p>`;
       }
     }
@@ -827,7 +875,7 @@ export default async function handler(request: Request, context: Context) {
 
   // Blog listing
   if (pathname === "/blog") {
-    const posts = await fetchSupabase("/blog_posts?is_published=eq.true&order=published_at.desc&limit=50&select=slug,title,excerpt,category,published_at,author") as any[] | null;
+    const posts = await fetchSupabaseAll("/blog_posts?is_published=eq.true&order=published_at.desc&select=slug,title,excerpt,category,published_at,author");
     let body = `<h1>Apartment and Multifamily Syndication Guides</h1>
 <p>Apartment syndication, also called multifamily syndication, is a deal where a sponsor raises capital from passive investors to buy and operate an apartment community.</p>
 <h2>Direct answers</h2>
