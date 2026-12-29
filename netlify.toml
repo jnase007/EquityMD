@@ -10,86 +10,13 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Edge Functions for SEO prerendering (bots get full HTML, users get SPA)
+# Agent readiness: public HTML for every user agent, Markdown negotiation, real 404s.
+# og-tags remains in the repo but is no longer routed; crawlers now receive the SPA shell
+# with the same public content injected into #root.
 [[edge_functions]]
-  function = "og-tags"
-  path = "/"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/find"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/directory"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/how-it-works"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/about"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/contact"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/pricing"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/resources/*"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/cities/*"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/blog/*"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/deals/*"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/syndicators/*"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/rankings"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/rankings/*"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/blog"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/success-stories"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/market-map"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/compare"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/new-pricing"
-
-[[edge_functions]]
-  function = "og-tags"
-  path = "/legal/*"
+  function = "agent-readiness"
+  path = "/*"
+  excludedPath = ["/assets/*", "/.netlify/*", "/*.js", "/*.css", "/*.map", "/*.png", "/*.jpg", "/*.jpeg", "/*.gif", "/*.svg", "/*.webp", "/*.ico", "/*.txt", "/*.xml", "/*.json", "/*.woff", "/*.woff2", "/*.pdf"]
 
 # SEO: Redirect www to non-www (canonical domain)
 [[redirects]]

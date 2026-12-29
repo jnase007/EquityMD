@@ -74,6 +74,9 @@
     <!-- Preconnect to external domains -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Keep prerendered public HTML available to no-JS clients; hide it before paint when JS runs. -->
+    <script>document.documentElement.classList.add("js");</script>
+    <style>.js [data-agent-prerender]{display:none!important}</style>
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->

@@ -1,5 +1,10 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Helmet, HelmetProvider } from 'react-helmet-async';
+
+function canonicalFromLocation(): string {
+  if (typeof window === 'undefined') return 'https://equitymd.com/';
+  return `${window.location.origin}${window.location.pathname}`;
+}
 
 interface BreadcrumbItem {
   name: string;
@@ -30,7 +35,7 @@ export function SEO({
   title = 'EquityMD | Real Estate Syndication Platform for Accredited Investors',
   description = 'Connect with syndicators and access institutional-quality real estate investments. Browse multifamily, commercial, and industrial deals. Free for investors.',
   image = 'https://auth.equitymd.com/storage/v1/object/public/images/shutterstock_2568276509.jpg',
-  url = typeof window !== 'undefined' ? window.location.href : 'https://equitymd.com',
+  url = canonicalFromLocation(),
   type = 'website',
   noindex = false,
   keywords = 'real estate syndication, accredited investor, commercial real estate, multifamily investment, passive income, real estate crowdfunding, syndication deals, real estate investing',
@@ -43,31 +48,34 @@ export function SEO({
 }: SEOProps) {
   const siteName = 'EquityMD';
   const twitterHandle = '@equitymd';
-  const canonicalUrl = canonical || url;
+  const canonicalUrl = (canonical || url).split('?')[0].split('#')[0];
 
-  // Organization Schema - appears on all pages
+  useEffect(() => {
+    const links = Array.from(document.querySelectorAll('link[rel="canonical"]'));
+    links.forEach((link, index) => {
+      if (index === 0) {
+        link.setAttribute('href', canonicalUrl);
+      } else {
+        link.remove();
+      }
+    });
+  }, [canonicalUrl]);
+
+  // Organization Schema - verified public contact details only
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": "https://equitymd.com/#organization",
     "name": "EquityMD",
     "alternateName": "Equity MD",
-    "url": "https://equitymd.com",
+    "url": "https://equitymd.com/",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://equitymd.com/logo.png",
-      "width": 512,
-      "height": 512
+      "url": "https://equitymd.com/logo-black.png"
     },
     "image": "https://auth.equitymd.com/storage/v1/object/public/images/shutterstock_2568276509.jpg",
     "description": "EquityMD is a premier real estate syndication marketplace connecting accredited investors with syndicators. Browse multifamily, commercial, and industrial investment opportunities.",
-    "foundingDate": "2024",
-    "founders": [
-      {
-        "@type": "Person",
-        "name": "EquityMD Team"
-      }
-    ],
+    "email": "hello@equitymd.com",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "3525 Hyland Ave Suite 235",
@@ -78,23 +86,15 @@ export function SEO({
     },
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+1-949-555-0100",
       "contactType": "customer service",
-      "email": "support@equitymd.com",
+      "email": "hello@equitymd.com",
+      "url": "https://equitymd.com/contact",
       "availableLanguage": "English"
     },
     "sameAs": [
-      "https://twitter.com/equitymd",
-      "https://linkedin.com/company/equitymd",
-      "https://facebook.com/equitymd"
-    ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "312",
-      "bestRating": "5",
-      "worstRating": "1"
-    }
+      "https://www.linkedin.com/company/106684116/",
+      "https://www.facebook.com/profile.php?id=61573998452520"
+    ]
   };
 
   // WebSite Schema with SearchAction - enables sitelinks search box

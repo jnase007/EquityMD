@@ -837,6 +837,8 @@ const STATIC_PAGES: Record<string, PageMeta> = {
 };
 
 export default async function handler(request: Request, context: Context) {
+  // Public HTML, Markdown, and 404s are handled by agent-readiness for every user agent.
+  return context.next();
   const userAgent = request.headers.get("user-agent") || "";
   if (!isBot(userAgent)) return context.next();
 
