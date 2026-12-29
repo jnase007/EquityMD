@@ -87,11 +87,17 @@ export default async function handler(request: Request, context: Context) {
     return;
   }
 
-  const origin = await context.next();
-  // Pretty URLs may 301 /directory to /directory/. Returning a new Response would
-  // swallow that redirect and leave users on Netlify's "Document moved" stub.
+  let origin = await context.next();
+  // Pretty URLs may 301 /directory to /directory/. Follow that internally so
+  // /directory stays a 200 HTML page, matching current production URLs.
   if (origin.status >= 300 && origin.status < 400) {
-    return origin;
+    const location = origin.headers.get("location") || "";
+    const nextUrl = new URL(location, request.url);
+    if (normalizePath(nextUrl.pathname) === pathname && nextUrl.pathname.endsWith("/")) {
+      origin = await context.next(new Request(nextUrl.toString(), request));
+    } else {
+      return origin;
+    }
   }
   const markdown = wantsMarkdown(request.headers.get("accept"));
 

@@ -57,9 +57,11 @@ function writeRoute(route: string, html: string) {
     fs.writeFileSync(SHELL_PATH, html);
     return;
   }
-  const dir = path.join(DIST, route.replace(/^\//, ""));
-  fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, "index.html"), html);
+  // Write about.html rather than about/index.html so Netlify Pretty URLs does not
+  // 301 /about to /about/. The SPA and existing links use the extensionless path.
+  const file = path.join(DIST, `${route.replace(/^\//, "")}.html`);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, html);
 }
 
 async function prerenderRoute(shell: string, route: string) {
